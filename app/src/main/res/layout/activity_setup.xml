@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+
+  <LinearLayout
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:orientation="vertical"
+      android:padding="16dp">
+
+      <ImageView
+          android:id="@+id/ic_setup"
+          android:layout_width="64dp"
+          android:layout_height="64dp"
+          android:src="@drawable/ic_setup"
+          android:contentDescription="@string/app_name" />
+
+      <TextView
+          android:id="@+id/google_status"
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:text="Not signed in"
+          android:textSize="16sp"
+          android:layout_marginTop="12dp" />
+
+      <Spinner
+          android:id="@+id/spinner_line"
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:layout_marginTop="12dp" />
+
+      <Spinner
+          android:id="@+id/spinner_facade"
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:layout_marginTop="12dp" />
+
+      <Button
+          android:id="@+id/btn_start_camera"
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:text="Start Camera"
+          android:layout_marginTop="16dp" />
+
+      <Button
+          android:id="@+id/btn_google_sign_in"
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:text="Google Sign-In"
+          android:layout_marginTop="12dp" />
+  </LinearLayout>
+</ScrollView>

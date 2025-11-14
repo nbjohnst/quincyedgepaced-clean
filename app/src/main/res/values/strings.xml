@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ===== Core used by MainActivity / layout ===== -->
+    <string name="app_name">Quincy Edge</string>
+    <string name="btn_film">Film</string>
+    <string name="btn_stop">Stop</string>
+    <string name="film_timer_initial">00:00</string>
+
+    <!-- Aliases so both old & new keys work -->
+    <string name="capture">@string/btn_capture</string>
+    <string name="auto">@string/toggle_auto</string>
+    <string name="video_review">@string/review_video</string>
+    <string name="image_review">@string/review_image</string>
+
+    <!-- ===== Status / content descriptions ===== -->
+    <string name="status_ready">Ready</string>
+    <string name="contentdesc_camera_preview">Camera preview</string>
+    <string name="contentdesc_gate_stripe">Gate stripe</string>
+    <string name="contentdesc_flash_overlay">Flash overlay</string>
+
+    <!-- ===== Facade chips ===== -->
+    <string name="facade_north">N</string>
+    <string name="facade_east">E</string>
+    <string name="facade_south">S</string>
+    <string name="facade_west">W</string>
+
+    <!-- ===== Review buttons (your originals) ===== -->
+    <string name="review_video">Review Video</string>
+    <string name="review_image">Review Image</string>
+
+    <!-- ===== Primary controls (your originals) ===== -->
+    <string name="btn_capture">Capture</string>
+    <string name="toggle_auto">Auto</string>
+    <string name="label_interval">Interval</string>
+    <string name="label_advanced">Advanced</string>
+
+    <!-- A11y (optional) -->
+    <string name="cd_capture_button">Capture photo</string>
+    <string name="cd_advanced_button">Open advanced settings</string>
+
+    <!-- ===== Upload row ===== -->
+    <string name="upload_to_drive">Upload to Drive</string>
+    <string name="cd_drive_icon">Google Drive</string>
+    <string name="upload_info_cd">Upload info</string>
+    <string name="upload_info_tooltip">Requires sign-in</string>
+
+    <!-- ===== Advanced sheet (v1 labels used by Main) ===== -->
+    <string name="adv_title">Advanced</string>
+    <string name="adv_resolution">Resolution</string>
+    <string name="adv_res_12">12 MP</string>
+    <string name="adv_res_24">24 MP</string>
+    <string name="adv_res_50">50 MP</string>
+    <string name="adv_jpeg_quality">JPEG Quality</string>
+    <string name="adv_exposure_comp">Exposure</string>
+    <string name="adv_strict_ns">Stricter N/S sharpness</string>
+    <string name="close">Close</string>
+
+    <!-- ===== Advanced sheet (v2 labels used by dialog_advanced.xml) ===== -->
+    <string name="res_12mp">12 MP</string>
+    <string name="res_24mp">24 MP</string>
+    <string name="res_50mp">50 MP</string>
+    <string name="label_jpeg_quality">JPEG Quality</string>
+    <string name="cd_slider_jpeg_quality">JPEG quality slider</string>
+    <string name="label_ev">Exposure</string>
+    <string name="cd_slider_exposure">Exposure compensation slider</string>
+    <string name="label_strict_ns">Stricter N/S sharpness</string>
+    <string name="btn_close">Close</string>
+
+    <!-- ===== Gallery Test activity ===== -->
+    <string name="gallery_pick">Pick image</string>
+    <string name="gallery_hint">Pick an image to run the detector</string>
+
+    <!-- Gallery/analysis status messages -->
+    <string name="status_mock_detector">Model not found — using mock detector</string>
+    <string name="status_loading">Loading…</string>
+    <string name="status_decode_fail">Couldn’t decode image</string>
+    <string name="status_detect_fail">Detection failed</string>
+    <string name="status_done">Done</string>
+    <string name="status_analyze_fail">Analyze error</string>
+
+    <!-- ===== Setup / Google Sign-In ===== -->
+    <string name="signed_in_fmt">Signed in: %1$s</string>
+    <string name="signed_in_drive_ok_fmt">Signed in: %1$s (Drive OK)</string>
+    <string name="signed_in_drive_missing_fmt">Signed in: %1$s (Drive missing)</string>
+    <string name="signed_in_drive_not_granted_fmt">Signed in: %1$s (Drive NOT granted)</string>
+    <string name="sign_in_failed">Sign-in failed</string>
+    <string name="sign_in_failed_toast">Google sign-in failed: %1$s</string>
+    <string name="launch_failed_fmt">Launch failed: %1$s</string>
+    <string name="play_services_missing_fmt">Play Services missing (%1$d)</string>
+    <string name="play_services_required">Google Play services is required for sign-in.</string>
+    <string name="requesting_drive_perm">Requesting Drive permission…</string>
+    <string name="signed_out">Signed out</string>
+</resources>

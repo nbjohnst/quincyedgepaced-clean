@@ -1,0 +1,7 @@
+{
+  "modelAsset": "quincy-unit-detector_v1_yolov8n_rfV2_640_2025-10-01_best_float16.tflite",
+  "labelsAsset": "yolo_labels.txt",
+  "inputSize": 640,
+  "confThresh": 0.10,
+  "iouThresh": 0.50
+}

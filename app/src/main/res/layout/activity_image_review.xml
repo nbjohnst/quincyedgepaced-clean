@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/rootImageReview"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000"
+    android:keepScreenOn="true">
+
+    <!-- The picked frame (the still image you're reviewing) -->
+    <ImageView
+        android:id="@+id/imgFrame"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:adjustViewBounds="true"
+        android:scaleType="fitCenter"
+        android:importantForAccessibility="no"
+        android:contentDescription="Picked still image"
+        android:background="#222222" />
+
+    <!-- Boxes drawn on top of the image -->
+    <com.example.quincyedgepaced.ui.OverlayView
+        android:id="@+id/overlayViewImage"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clickable="false"
+        android:focusable="false"
+        android:importantForAccessibility="no" />
+
+    <!-- Optional: small progress spinner you can show/hide while running YOLO -->
+    <ProgressBar
+        android:id="@+id/progressDetect"
+        style="?android:attr/progressBarStyleSmall"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_gravity="center"
+        android:visibility="gone" />
+
+    <!-- Bottom status / pick button bar, overlaid at the bottom -->
+    <LinearLayout
+        android:id="@+id/bottomBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:orientation="vertical"
+        android:padding="12dp"
+        android:background="#AA000000">
+
+        <TextView
+            android:id="@+id/txtImageStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Pick an image"
+            android:textColor="#FFFFFF"
+            android:textSize="14sp" />
+
+        <!-- NEW: shows human-friendly file name/path -->
+        <TextView
+            android:id="@+id/txtImagePath"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="—"
+            android:textColor="#CCCCCC"
+            android:textSize="12sp"
+            android:ellipsize="end"
+            android:singleLine="true"
+            android:paddingTop="4dp"
+            android:paddingBottom="8dp" />
+
+        <Button
+            android:id="@+id/btnPickImage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Pick Image" />
+    </LinearLayout>
+
+</FrameLayout>

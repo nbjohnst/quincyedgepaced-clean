@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Resolution chips -->
+        <com.google.android.material.chip.ChipGroup
+            android:id="@+id/group_resolution"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:singleSelection="true"
+            app:selectionRequired="true"
+            app:chipSpacingHorizontal="8dp"
+            app:chipSpacingVertical="4dp"
+            tools:ignore="MissingClass">
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chip_res_12"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:checkable="true"
+                android:text="@string/res_12mp" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chip_res_24"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:checkable="true"
+                android:text="@string/res_24mp" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chip_res_50"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:checkable="true"
+                android:text="@string/res_50mp" />
+        </com.google.android.material.chip.ChipGroup>
+
+        <!-- JPEG quality -->
+        <TextView
+            android:id="@+id/label_jpeg"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:labelFor="@id/slider_jpeg"
+            android:text="@string/label_jpeg_quality" />
+
+        <com.google.android.material.slider.Slider
+            android:id="@+id/slider_jpeg"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:contentDescription="@string/cd_slider_jpeg_quality"
+            android:valueFrom="70"
+            android:valueTo="100"
+            android:stepSize="1"
+            app:labelBehavior="floating"
+            tools:ignore="MissingClass" />
+
+        <TextView
+            android:id="@+id/tv_jpeg_value"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            tools:text="95" />
+
+        <!-- Exposure compensation -->
+        <TextView
+            android:id="@+id/label_ev"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:labelFor="@id/slider_ev"
+            android:text="@string/label_ev" />
+
+        <com.google.android.material.slider.Slider
+            android:id="@+id/slider_ev"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:contentDescription="@string/cd_slider_exposure"
+            android:valueFrom="-5"
+            android:valueTo="5"
+            android:stepSize="1"
+            app:labelBehavior="floating"
+            tools:ignore="MissingClass" />
+
+        <TextView
+            android:id="@+id/tv_ev_value"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            tools:text="EV 0.0" />
+
+        <!-- Strict N/S gating -->
+        <com.google.android.material.materialswitch.MaterialSwitch
+            android:id="@+id/toggle_strict_ns"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/label_strict_ns"
+            tools:ignore="MissingClass" />
+
+        <!-- Close -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_close"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/btn_close"
+            tools:ignore="MissingClass" />
+    </LinearLayout>
+</ScrollView>

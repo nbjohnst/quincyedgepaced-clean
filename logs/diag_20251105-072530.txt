@@ -1,0 +1,127 @@
+=== DEVICE INFO (Wed Nov  5 07:25:30 EST 2025) ===
+samsung
+SM-S928U
+16
+36
+
+=== PACKAGE INFO ===
+Activity Resolver Table:
+  Non-Data Actions:
+      android.intent.action.MAIN:
+        50ef725 com.example.quincyedgepaced/.MainActivity filter 24ab0fa
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.LAUNCHER"
+
+Receiver Resolver Table:
+  Non-Data Actions:
+      android.intent.action.BATTERY_OKAY:
+        9dce0a1 com.example.quincyedgepaced/androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy filter d02e2c6
+          Action: "android.intent.action.BATTERY_OKAY"
+          Action: "android.intent.action.BATTERY_LOW"
+      android.intent.action.ACTION_POWER_DISCONNECTED:
+        715b6ab com.example.quincyedgepaced/androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy filter 5291108
+          Action: "android.intent.action.ACTION_POWER_DISCONNECTED"
+          Action: "android.intent.action.ACTION_POWER_CONNECTED"
+      androidx.profileinstaller.action.SAVE_PROFILE:
+        f24f395 com.example.quincyedgepaced/androidx.profileinstaller.ProfileInstallReceiver filter ec6cc38
+          Action: "androidx.profileinstaller.action.SAVE_PROFILE"
+      android.intent.action.DEVICE_STORAGE_LOW:
+        6771287 com.example.quincyedgepaced/androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy filter 3c235b4
+          Action: "android.intent.action.DEVICE_STORAGE_LOW"
+          Action: "android.intent.action.DEVICE_STORAGE_OK"
+      android.net.conn.CONNECTIVITY_CHANGE:
+        345e5dd com.example.quincyedgepaced/androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy filter 6ba6552
+          Action: "android.net.conn.CONNECTIVITY_CHANGE"
+      android.intent.action.DEVICE_STORAGE_OK:
+        6771287 com.example.quincyedgepaced/androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy filter 3c235b4
+          Action: "android.intent.action.DEVICE_STORAGE_LOW"
+          Action: "android.intent.action.DEVICE_STORAGE_OK"
+      androidx.profileinstaller.action.INSTALL_PROFILE:
+        f24f395 com.example.quincyedgepaced/androidx.profileinstaller.ProfileInstallReceiver filter f314caa
+          Action: "androidx.profileinstaller.action.INSTALL_PROFILE"
+      android.intent.action.BATTERY_LOW:
+        9dce0a1 com.example.quincyedgepaced/androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy filter d02e2c6
+          Action: "android.intent.action.BATTERY_OKAY"
+          Action: "android.intent.action.BATTERY_LOW"
+      android.intent.action.TIMEZONE_CHANGED:
+        7a85023 com.example.quincyedgepaced/androidx.work.impl.background.systemalarm.RescheduleReceiver filter 926f920
+          Action: "android.intent.action.TIMEZONE_CHANGED"
+          Action: "android.intent.action.TIME_SET"
+          Action: "android.intent.action.BOOT_COMPLETED"
+      android.intent.action.TIME_SET:
+        7a85023 com.example.quincyedgepaced/androidx.work.impl.background.systemalarm.RescheduleReceiver filter 926f920
+          Action: "android.intent.action.TIMEZONE_CHANGED"
+          Action: "android.intent.action.TIME_SET"
+          Action: "android.intent.action.BOOT_COMPLETED"
+      androidx.profileinstaller.action.SKIP_FILE:
+        f24f395 com.example.quincyedgepaced/androidx.profileinstaller.ProfileInstallReceiver filter 2d5a09b
+          Action: "androidx.profileinstaller.action.SKIP_FILE"
+      androidx.profileinstaller.action.BENCHMARK_OPERATION:
+        f24f395 com.example.quincyedgepaced/androidx.profileinstaller.ProfileInstallReceiver filter 82e3411
+          Action: "androidx.profileinstaller.action.BENCHMARK_OPERATION"
+      android.intent.action.BOOT_COMPLETED:
+        7a85023 com.example.quincyedgepaced/androidx.work.impl.background.systemalarm.RescheduleReceiver filter 926f920
+          Action: "android.intent.action.TIMEZONE_CHANGED"
+          Action: "android.intent.action.TIME_SET"
+          Action: "android.intent.action.BOOT_COMPLETED"
+      android.intent.action.ACTION_POWER_CONNECTED:
+        715b6ab com.example.quincyedgepaced/androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy filter 5291108
+          Action: "android.intent.action.ACTION_POWER_DISCONNECTED"
+          Action: "android.intent.action.ACTION_POWER_CONNECTED"
+      androidx.work.diagnostics.REQUEST_DIAGNOSTICS:
+        325cb7f com.example.quincyedgepaced/androidx.work.impl.diagnostics.DiagnosticsReceiver filter e52874c
+          Action: "androidx.work.diagnostics.REQUEST_DIAGNOSTICS"
+      androidx.work.impl.background.systemalarm.UpdateProxies:
+        44002d9 com.example.quincyedgepaced/androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver filter cf5849e
+          Action: "androidx.work.impl.background.systemalarm.UpdateProxies"
+
+Domain verification status:
+
+Permissions:
+  Permission [com.example.quincyedgepaced.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION] (21865e9):
+    sourcePackage=com.example.quincyedgepaced
+    uid=10456 gids=[] type=0 prot=signature
+    perm=PermissionInfo{ea6926e com.example.quincyedgepaced.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION}
+    flags=0x0
+
+Registered ContentProviders:
+  com.example.quincyedgepaced/com.google.mlkit.common.internal.MlKitInitProvider:
+    Provider{c9e0d0f com.example.quincyedgepaced/com.google.mlkit.common.internal.MlKitInitProvider}
+  com.example.quincyedgepaced/androidx.startup.InitializationProvider:
+    Provider{fe0519c com.example.quincyedgepaced/androidx.startup.InitializationProvider}
+
+ContentProvider Authorities:
+  [com.example.quincyedgepaced.mlkitinitprovider]:
+    Provider{c9e0d0f com.example.quincyedgepaced/com.google.mlkit.common.internal.MlKitInitProvider}
+      applicationInfo=ApplicationInfo{60877a5 com.example.quincyedgepaced}
+  [com.example.quincyedgepaced.androidx-startup]:
+    Provider{fe0519c com.example.quincyedgepaced/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{4ad677a com.example.quincyedgepaced}
+
+Key Set Manager:
+  [com.example.quincyedgepaced]
+      Signing KeySets: 187
+
+Packages:
+  Package [com.example.quincyedgepaced] (aa1b368):
+    appId=10456
+    pkg=Package{5b86b2b com.example.quincyedgepaced}
+    codePath=/data/app/~~0DZhUv-Ed9TaL97ZxED-Dw==/com.example.quincyedgepaced-B8vlxSjkZIPEqtpnECqWXA==
+    resourcePath=/data/app/~~0DZhUv-Ed9TaL97ZxED-Dw==/com.example.quincyedgepaced-B8vlxSjkZIPEqtpnECqWXA==
+    legacyNativeLibraryDir=/data/app/~~0DZhUv-Ed9TaL97ZxED-Dw==/com.example.quincyedgepaced-B8vlxSjkZIPEqtpnECqWXA==/lib
+    extractNativeLibs=false
+    primaryCpuAbi=arm64-v8a
+    secondaryCpuAbi=null
+    cpuAbiOverride=null
+    versionCode=1 minSdk=24 targetSdk=34
+    minExtensionVersions=[]
+    versionName=1.0
+    hiddenApiEnforcementPolicy=2
+    usesNonSdkApi=false
+    splits=[base]
+    apkSigningVersion=2
+    flags=[ DEBUGGABLE HAS_CODE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP ]
+    privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION ALLOW_AUDIO_PLAYBACK_CAPTURE PARTIALLY_DIRECT_BOOT_AWARE PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+    forceQueryable=false
+    pageSizeCompat=0
+    queriesIntents=[Intent { act=androidx.camera.extensions.action.VENDOR_ACTION }]

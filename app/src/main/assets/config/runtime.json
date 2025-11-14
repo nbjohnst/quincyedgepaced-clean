@@ -1,0 +1,7 @@
+{
+  "defaultIntervalSec": 1.5,
+  "defaultResolution": "MP12",
+  "defaultExposureIndex": 0,
+  "strictNorthSouthSharpness": false
+}
+

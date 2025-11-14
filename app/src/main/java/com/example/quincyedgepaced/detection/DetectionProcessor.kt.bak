@@ -1,0 +1,171 @@
+package com.example.quincyedgepaced.detection
+
+import android.graphics.RectF
+import com.example.quincyedgepaced.ml.Detector
+import com.example.quincyedgepaced.ui.OverlayView
+
+/**
+ * Lightweight processor that converts the analyzer's frame output into
+ * a simple result used by MainActivity for gating + status text.
+ *
+ * Reflection-friendly so it stays decoupled from the analyzer's internal types.
+ */
+class DetectionProcessor(
+    @Suppress("unused") private val detector: Detector
+) {
+
+    /**
+     * Add [detections] (overlay-space boxes) so optional tracking can be enabled
+     * by consumers without changing this processor later.
+     */
+    data class Result(
+        val gateOk: Boolean,
+        val topUnit: Any?,
+        val topTag: Any?,
+        val tagText: String?,
+        val detections: List<OverlayView.Item.Box> = emptyList()
+    )
+
+    /**
+     * Accepts whatever the analyzer sends (e.g., ImageAnalyzer.FrameOut).
+     * We inspect a few common field names via reflection:
+     *  - detections / results / boxes / predictions  → List<*>
+     *  - tagText / ocrText / text                   → String
+     *
+     * If nothing is available, we fall back to "no unit detected".
+     */
+    fun process(frame: Any): Result {
+        // Try to read a list-like thing from common property names.
+        val rawList: List<Any> = firstNonNull<List<Any>>(
+            frame,
+            listOf("detections", "results", "boxes", "predictions")
+        ) ?: emptyList()
+
+        // Convert whatever we found into overlay-space boxes if possible.
+        val overlayBoxes: List<OverlayView.Item.Box> = coerceToOverlayBoxes(rawList)
+
+        // For gating/status, try to pick a "unit" vs a "tag" by looking at a label-ish field.
+        val topUnit = rawList.firstOrNull { it.hasLabelAnyOf("unit", "truck", "forklift", "pallet") }
+            ?: rawList.firstOrNull()
+
+        val topTag = rawList.firstOrNull { it.hasLabelAnyOf("tag", "label", "barcode", "qr", "text") }
+
+        // Try to pull recognized text either from the frame or from the chosen tag object.
+        val tagText =
+            firstNonNull<String>(frame, listOf("tagText", "ocrText", "text")) ?:
+            firstNonNull<String>(topTag, listOf("tagText", "ocrText", "text"))
+
+        // Gate rule: consider gate OK if we found anything that looks like a "unit".
+        val gateOk = topUnit != null
+
+        return Result(
+            gateOk = gateOk,
+            topUnit = topUnit,
+            topTag = topTag,
+            tagText = tagText?.takeIf { it.isNotBlank() },
+            detections = overlayBoxes
+        )
+    }
+
+    // ------- helpers -------
+
+    /**
+     * Read the first available property with any of the given names from [holder],
+     * returning it cast to T (or null).
+     */
+    @Suppress("UNCHECKED_CAST")
+    private fun <T> firstNonNull(holder: Any?, names: List<String>): T? {
+        if (holder == null) return null
+        val cls = holder::class.java
+
+        // Try public getters first (Kotlin/Java properties)
+        for (n in names) {
+            val cap = n.replaceFirstChar { if (it.isLowerCase()) it.titlecase() else it.toString() }
+            val getterNames = listOf("get$cap", "is$cap")
+
+            for (g in getterNames) {
+                runCatching {
+                    val m = cls.methods.firstOrNull { it.name == g && it.parameterTypes.isEmpty() }
+                    val v = m?.invoke(holder)
+                    if (v != null) return v as? T
+                }
+            }
+
+            // Backing field
+            runCatching {
+                val f = cls.declaredFields.firstOrNull { it.name.equals(n, ignoreCase = true) }
+                if (f != null) {
+                    f.isAccessible = true
+                    val v = f.get(holder)
+                    if (v != null) return v as? T
+                }
+            }
+        }
+        return null
+    }
+
+    /**
+     * Tries to see if this object has a label/class name that matches any of the provided tokens.
+     */
+    private fun Any.hasLabelAnyOf(vararg tokens: String): Boolean {
+        val label = firstNonNull<String>(this, listOf("label", "className", "cls", "name"))
+            ?: firstNonNull<String>(this, listOf("category", "type"))
+            ?: return false
+        val norm = label.lowercase()
+        return tokens.any { norm.contains(it.lowercase()) }
+    }
+
+    /**
+     * Attempt to convert an arbitrary list of detection-like objects into
+     * a list of [OverlayView.Item.Box]. Supports:
+     *  - Already-typed OverlayView.Item.Box
+     *  - Objects with fields/properties: rect(RectF), label(String), score(Float/Double)
+     *  - Objects with (left, top, right, bottom) + label/score
+     */
+    @Suppress("UNCHECKED_CAST")
+    private fun coerceToOverlayBoxes(list: List<Any>): List<OverlayView.Item.Box> {
+        if (list.isEmpty()) return emptyList()
+
+        // Case 1: already the correct type
+        if (list.first() is OverlayView.Item.Box) {
+            return list as List<OverlayView.Item.Box>
+        }
+
+        fun anyToFloat(x: Any?): Float? = when (x) {
+            is Float -> x
+            is Double -> x.toFloat()
+            is Int -> x.toFloat()
+            is Number -> x.toFloat()
+            else -> null
+        }
+
+        val out = mutableListOf( )
+        list.forEach { item ->
+            // Try to get a RectF directly
+            val rect = firstNonNull<RectF>(item, listOf("rect", "bounds", "box"))
+                ?: run {
+                    // Or construct RectF from {left, top, right, bottom}
+                    val l = anyToFloat(firstNonNull<Any>(item, listOf("left", "x0", "l")))
+                    val t = anyToFloat(firstNonNull<Any>(item, listOf("top", "y0", "t")))
+                    val r = anyToFloat(firstNonNull<Any>(item, listOf("right", "x1", "r")))
+                    val b = anyToFloat(firstNonNull<Any>(item, listOf("bottom", "y1", "b")))
+                    if (l != null && t != null && r != null && b != null) RectF(l, t, r, b) else null
+                }
+
+            if (rect != null) {
+                val label = firstNonNull<String>(item, listOf("label", "className", "cls", "name"))
+                    ?: "obj"
+                val score = anyToFloat(firstNonNull<Any>(item, listOf("score", "confidence", "prob"))) ?: 0f
+
+                out += OverlayView.Item.Box(
+                    rect = rect,
+                    label = label,
+                    score = score,
+                    color = null,   // let the overlay or caller decide color
+                    fill = false
+                )
+            }
+        }
+        return out
+    }
+}

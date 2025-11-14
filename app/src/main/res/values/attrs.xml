@@ -1,0 +1,9 @@
+<resources>
+    <declare-styleable name="LaserOverlayView">
+        <attr name="gridStepPx" format="integer"/>
+        <attr name="gridAlpha" format="integer"/>
+        <attr name="lineWidthPx" format="dimension"/>
+        <attr name="laserColor" format="color"/>
+        <attr name="autoStart" format="boolean"/>
+    </declare-styleable>
+</resources>

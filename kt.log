@@ -1,0 +1,1295 @@
+Initialized native services in: /Users/nicholasjohnstone/.gradle/native
+Initialized jansi services in: /Users/nicholasjohnstone/.gradle/native
+Received JVM installation metadata from '/Library/Java/JavaVirtualMachines/temurin-17.jdk/Contents/Home': {JAVA_HOME=/Library/Java/JavaVirtualMachines/temurin-17.jdk/Contents/Home, JAVA_VERSION=17.0.16, JAVA_VENDOR=Eclipse Adoptium, RUNTIME_NAME=OpenJDK Runtime Environment, RUNTIME_VERSION=17.0.16+8, VM_NAME=OpenJDK 64-Bit Server VM, VM_VERSION=17.0.16+8, VM_VENDOR=Eclipse Adoptium, OS_ARCH=aarch64}
+Found daemon DaemonInfo{pid=3299, address=[1c31aac4-0382-478f-a770-b3d83b08731d port:51960, addresses:[/127.0.0.1]], state=Idle, lastBusy=1758909531207, context=DefaultDaemonContext[uid=6c4d3609-39b6-4562-994a-b389a17fd8c5,javaHome=/Applications/Android Studio.app/Contents/jbr/Contents/Home,daemonRegistryDir=/Users/nicholasjohnstone/.gradle/daemon,pid=3299,idleTimeout=10800000,priority=NORMAL,applyInstrumentationAgent=true,daemonOpts=--add-opens=java.base/java.util=ALL-UNNAMED,--add-opens=java.base/java.lang=ALL-UNNAMED,--add-opens=java.base/java.lang.invoke=ALL-UNNAMED,--add-opens=java.prefs/java.util.prefs=ALL-UNNAMED,--add-opens=java.base/java.nio.charset=ALL-UNNAMED,--add-opens=java.base/java.net=ALL-UNNAMED,--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED,-Xmx2048m,-Dfile.encoding=UTF-8,-Duser.country=US,-Duser.language=en,-Duser.variant]} however its context does not match the desired criteria.
+Java home is different.
+Wanted: DefaultDaemonContext[uid=null,javaHome=/Library/Java/JavaVirtualMachines/temurin-17.jdk/Contents/Home,daemonRegistryDir=/Users/nicholasjohnstone/.gradle/daemon,pid=7186,idleTimeout=null,priority=NORMAL,applyInstrumentationAgent=true,daemonOpts=--add-opens=java.base/java.util=ALL-UNNAMED,--add-opens=java.base/java.lang=ALL-UNNAMED,--add-opens=java.base/java.lang.invoke=ALL-UNNAMED,--add-opens=java.prefs/java.util.prefs=ALL-UNNAMED,--add-opens=java.base/java.nio.charset=ALL-UNNAMED,--add-opens=java.base/java.net=ALL-UNNAMED,--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED,-Xmx2048m,-Dfile.encoding=UTF-8,-Duser.country=US,-Duser.language=en,-Duser.variant]
+Actual: DefaultDaemonContext[uid=6c4d3609-39b6-4562-994a-b389a17fd8c5,javaHome=/Applications/Android Studio.app/Contents/jbr/Contents/Home,daemonRegistryDir=/Users/nicholasjohnstone/.gradle/daemon,pid=3299,idleTimeout=10800000,priority=NORMAL,applyInstrumentationAgent=true,daemonOpts=--add-opens=java.base/java.util=ALL-UNNAMED,--add-opens=java.base/java.lang=ALL-UNNAMED,--add-opens=java.base/java.lang.invoke=ALL-UNNAMED,--add-opens=java.prefs/java.util.prefs=ALL-UNNAMED,--add-opens=java.base/java.nio.charset=ALL-UNNAMED,--add-opens=java.base/java.net=ALL-UNNAMED,--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED,-Xmx2048m,-Dfile.encoding=UTF-8,-Duser.country=US,-Duser.language=en,-Duser.variant]
+
+  Looking for a different daemon...
+The client will now receive all logging from the daemon (pid: 6928). The daemon log file: /Users/nicholasjohnstone/.gradle/daemon/8.2/daemon-6928.out.log
+Starting 4th build in daemon [uptime: 8 mins 15.951 secs, performance: 99%, GC rate: 0.00/s, heap usage: 0% of 2 GiB]
+Using 10 worker leases.
+Now considering [/Users/nicholasjohnstone/Desktop/quincyedgepaced copy] as hierarchies to watch
+Watching the file system is configured to be enabled if available
+File system watching is active
+Starting Build
+The configuration classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+The configuration classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+The configuration classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+The configuration classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+Settings evaluated using settings file '/Users/nicholasjohnstone/Desktop/quincyedgepaced copy/settings.gradle.kts'.
+Skipping generation of dependency accessors for libs as it is up-to-date.
+Projects loaded. Root project using build file '/Users/nicholasjohnstone/Desktop/quincyedgepaced copy/build.gradle.kts'.
+Included projects: [root project 'quincyedgepaced', project ':app']
+
+> Configure project :
+Evaluating root project 'quincyedgepaced' using build file '/Users/nicholasjohnstone/Desktop/quincyedgepaced copy/build.gradle.kts'.
+The configuration detachedConfiguration1 is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+The configuration detachedConfiguration1 is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+The configuration detachedConfiguration1 is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+The configuration detachedConfiguration1 is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+The configuration detachedConfiguration2 is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+The configuration detachedConfiguration2 is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+The configuration detachedConfiguration2 is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+The configuration detachedConfiguration2 is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+The configuration detachedConfiguration3 is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+The configuration detachedConfiguration3 is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+The configuration detachedConfiguration3 is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+The configuration detachedConfiguration3 is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+The configuration :classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+The configuration :classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+The configuration :classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+The configuration :classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+
+> Configure project :app
+Evaluating project ':app' using build file '/Users/nicholasjohnstone/Desktop/quincyedgepaced copy/app/build.gradle.kts'.
+The configuration :app:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+The configuration :app:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+The configuration :app:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+The configuration :app:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+Using default execution profile
+Using Kotlin Gradle Plugin gradle82 variant
+Caching disabled for Kotlin DSL accessors for project ':app' because:
+  Build cache is disabled
+Skipping Kotlin DSL accessors for project ':app' as it is up-to-date.
+All projects evaluated.
+The configuration :classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+The configuration :classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+The configuration :classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+The configuration :classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+The configuration :classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+The configuration :classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+The configuration :classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+The configuration :classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+The configuration :classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+The configuration :classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+The configuration :app:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+The configuration :app:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+The configuration :app:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+The configuration :app:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+The configuration :app:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+The configuration :app:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+The configuration :app:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+The configuration :app:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+The configuration :app:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+The configuration :app:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+Task path ':app:compileDebugKotlin' matched project ':app'
+Task name matched 'compileDebugKotlin'
+Selected primary task 'compileDebugKotlin' from project :app
+Tasks to be executed: [task ':app:checkKotlinGradlePluginConfigurationErrors', task ':app:preBuild', task ':app:preDebugBuild', task ':app:checkDebugAarMetadata', task ':app:generateDebugResValues', task ':app:mapDebugSourceSetPaths', task ':app:generateDebugResources', task ':app:mergeDebugResources', task ':app:packageDebugResources', task ':app:parseDebugLocalResources', task ':app:createDebugCompatibleScreenManifests', task ':app:extractDeepLinksDebug', task ':app:processDebugMainManifest', task ':app:processDebugManifest', task ':app:processDebugManifestForPackage', task ':app:processDebugResources', task ':app:compileDebugKotlin']
+Tasks that were excluded: []
+Analytics other plugin to proto: Unknown plugin type org.gradle.kotlin.dsl.provider.plugins.KotlinScriptRootPlugin$Inject expected enum ORG_GRADLE_KOTLIN_DSL_PROVIDER_PLUGINS_KOTLINSCRIPTROOTPLUGIN
+Analytics other plugin to proto: Unknown plugin type org.gradle.kotlin.dsl.provider.plugins.KotlinScriptBasePlugin$Inject expected enum ORG_GRADLE_KOTLIN_DSL_PROVIDER_PLUGINS_KOTLINSCRIPTBASEPLUGIN
+Analytics other plugin to proto: Unknown plugin type org.gradle.api.plugins.JvmEcosystemPlugin$Inject expected enum ORG_GRADLE_API_PLUGINS_JVMECOSYSTEMPLUGIN
+Analytics other plugin to proto: Unknown plugin type org.gradle.api.plugins.JvmToolchainsPlugin$Inject expected enum ORG_GRADLE_API_PLUGINS_JVMTOOLCHAINSPLUGIN
+Analytics other plugin to proto: Unknown plugin type org.jetbrains.kotlin.gradle.internal.ParcelizeSubplugin expected enum ORG_JETBRAINS_KOTLIN_GRADLE_INTERNAL_PARCELIZESUBPLUGIN
+Analytics other plugin to proto: Unknown plugin type org.gradle.kotlin.dsl.provider.plugins.KotlinScriptBasePlugin$Inject expected enum ORG_GRADLE_KOTLIN_DSL_PROVIDER_PLUGINS_KOTLINSCRIPTBASEPLUGIN
+Resolve mutations for :app:checkKotlinGradlePluginConfigurationErrors (Thread[Execution worker,5,main]) started.
+:app:checkKotlinGradlePluginConfigurationErrors (Thread[Execution worker Thread 8,5,main]) started.
+
+> Task :app:checkKotlinGradlePluginConfigurationErrors
+Caching disabled for task ':app:checkKotlinGradlePluginConfigurationErrors' because:
+  Build cache is disabled
+Task ':app:checkKotlinGradlePluginConfigurationErrors' is not up-to-date because:
+  Task has not declared any outputs despite executing actions.
+Resolve mutations for :app:preBuild (Thread[Execution worker Thread 8,5,main]) started.
+:app:preBuild (Thread[Execution worker Thread 8,5,main]) started.
+
+> Task :app:preBuild UP-TO-DATE
+Skipping task ':app:preBuild' as it has no actions.
+Resolve mutations for :app:preDebugBuild (Thread[Execution worker Thread 8,5,main]) started.
+:app:preDebugBuild (Thread[Execution worker Thread 8,5,main]) started.
+
+> Task :app:preDebugBuild UP-TO-DATE
+Skipping task ':app:preDebugBuild' as it has no actions.
+Resolve mutations for :app:checkDebugAarMetadata (Thread[Execution worker Thread 8,5,main]) started.
+:app:checkDebugAarMetadata (Thread[Execution worker Thread 8,5,main]) started.
+
+> Task :app:checkDebugAarMetadata UP-TO-DATE
+Transforming material-1.12.0.aar (com.google.android.material:material:1.12.0) with ExtractAarTransform
+Transforming material-1.12.0.aar (com.google.android.material:material:1.12.0) with AarTransform
+Transforming camera-camera2-1.3.4.aar (androidx.camera:camera-camera2:1.3.4) with ExtractAarTransform
+Transforming camera-camera2-1.3.4.aar (androidx.camera:camera-camera2:1.3.4) with AarTransform
+Transforming camera-core-1.3.4.aar (androidx.camera:camera-core:1.3.4) with ExtractAarTransform
+Transforming camera-video-1.3.4.aar (androidx.camera:camera-video:1.3.4) with ExtractAarTransform
+Transforming camera-video-1.3.4.aar (androidx.camera:camera-video:1.3.4) with AarTransform
+Transforming appcompat-1.7.0.aar (androidx.appcompat:appcompat:1.7.0) with ExtractAarTransform
+Transforming camera-core-1.3.4.aar (androidx.camera:camera-core:1.3.4) with AarTransform
+Transforming barcode-scanning-17.2.0.aar (com.google.mlkit:barcode-scanning:17.2.0) with ExtractAarTransform
+Transforming appcompat-1.7.0.aar (androidx.appcompat:appcompat:1.7.0) with AarTransform
+Transforming barcode-scanning-17.2.0.aar (com.google.mlkit:barcode-scanning:17.2.0) with AarTransform
+Transforming barcode-scanning-common-17.0.0.aar (com.google.mlkit:barcode-scanning-common:17.0.0) with ExtractAarTransform
+Transforming play-services-mlkit-barcode-scanning-18.3.0.aar (com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.0) with ExtractAarTransform
+Transforming camera-lifecycle-1.3.4.aar (androidx.camera:camera-lifecycle:1.3.4) with ExtractAarTransform
+Transforming text-recognition-16.0.0.aar (com.google.mlkit:text-recognition:16.0.0) with ExtractAarTransform
+Transforming camera-lifecycle-1.3.4.aar (androidx.camera:camera-lifecycle:1.3.4) with AarTransform
+Transforming text-recognition-16.0.0.aar (com.google.mlkit:text-recognition:16.0.0) with AarTransform
+Transforming play-services-mlkit-barcode-scanning-18.3.0.aar (com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.0) with AarTransform
+Transforming barcode-scanning-common-17.0.0.aar (com.google.mlkit:barcode-scanning-common:17.0.0) with AarTransform
+Transforming barcode-scanning-common-17.0.0.aar (com.google.mlkit:barcode-scanning-common:17.0.0) with ExtractAarTransform
+Transforming camera-view-1.3.4.aar (androidx.camera:camera-view:1.3.4) with ExtractAarTransform
+Transforming barcode-scanning-common-17.0.0.aar (com.google.mlkit:barcode-scanning-common:17.0.0) with AarTransform
+Transforming vision-common-17.3.0.aar (com.google.mlkit:vision-common:17.3.0) with ExtractAarTransform
+Transforming vision-common-17.3.0.aar (com.google.mlkit:vision-common:17.3.0) with ExtractAarTransform
+Transforming viewpager2-1.0.0.aar (androidx.viewpager2:viewpager2:1.0.0) with ExtractAarTransform
+Transforming play-services-mlkit-text-recognition-19.0.0.aar (com.google.android.gms:play-services-mlkit-text-recognition:19.0.0) with ExtractAarTransform
+Transforming constraintlayout-2.1.4.aar (androidx.constraintlayout:constraintlayout:2.1.4) with ExtractAarTransform
+Transforming appcompat-resources-1.7.0.aar (androidx.appcompat:appcompat-resources:1.7.0) with ExtractAarTransform
+Transforming text-recognition-bundled-common-16.0.0.aar (com.google.mlkit:text-recognition-bundled-common:16.0.0) with ExtractAarTransform
+Transforming constraintlayout-2.1.4.aar (androidx.constraintlayout:constraintlayout:2.1.4) with AarTransform
+Transforming play-services-mlkit-text-recognition-19.0.0.aar (com.google.android.gms:play-services-mlkit-text-recognition:19.0.0) with AarTransform
+Transforming text-recognition-bundled-common-16.0.0.aar (com.google.mlkit:text-recognition-bundled-common:16.0.0) with AarTransform
+Transforming vision-common-17.3.0.aar (com.google.mlkit:vision-common:17.3.0) with ExtractAarTransform
+Transforming play-services-mlkit-text-recognition-common-19.0.0.aar (com.google.android.gms:play-services-mlkit-text-recognition-common:19.0.0) with ExtractAarTransform
+Transforming viewpager2-1.0.0.aar (androidx.viewpager2:viewpager2:1.0.0) with AarTransform
+Transforming play-services-mlkit-text-recognition-common-19.0.0.aar (com.google.android.gms:play-services-mlkit-text-recognition-common:19.0.0) with AarTransform
+Transforming vision-common-17.3.0.aar (com.google.mlkit:vision-common:17.3.0) with AarTransform
+Transforming vision-common-17.3.0.aar (com.google.mlkit:vision-common:17.3.0) with AarTransform
+Transforming common-18.9.0.aar (com.google.mlkit:common:18.9.0) with ExtractAarTransform
+Transforming common-18.9.0.aar (com.google.mlkit:common:18.9.0) with ExtractAarTransform
+Transforming common-18.9.0.aar (com.google.mlkit:common:18.9.0) with ExtractAarTransform
+Transforming camera-view-1.3.4.aar (androidx.camera:camera-view:1.3.4) with AarTransform
+Transforming common-18.9.0.aar (com.google.mlkit:common:18.9.0) with AarTransform
+Transforming common-18.9.0.aar (com.google.mlkit:common:18.9.0) with AarTransform
+Transforming common-18.9.0.aar (com.google.mlkit:common:18.9.0) with ExtractAarTransform
+Transforming common-18.9.0.aar (com.google.mlkit:common:18.9.0) with ExtractAarTransform
+Transforming vision-common-17.3.0.aar (com.google.mlkit:vision-common:17.3.0) with AarTransform
+Transforming vision-common-17.3.0.aar (com.google.mlkit:vision-common:17.3.0) with ExtractAarTransform
+Transforming vision-common-17.3.0.aar (com.google.mlkit:vision-common:17.3.0) with ExtractAarTransform
+Transforming play-services-base-18.1.0.aar (com.google.android.gms:play-services-base:18.1.0) with ExtractAarTransform
+Transforming appcompat-resources-1.7.0.aar (androidx.appcompat:appcompat-resources:1.7.0) with AarTransform
+Transforming vision-common-17.3.0.aar (com.google.mlkit:vision-common:17.3.0) with AarTransform
+Transforming vision-common-17.3.0.aar (com.google.mlkit:vision-common:17.3.0) with AarTransform
+Transforming play-services-base-18.1.0.aar (com.google.android.gms:play-services-base:18.1.0) with ExtractAarTransform
+Transforming play-services-base-18.1.0.aar (com.google.android.gms:play-services-base:18.1.0) with ExtractAarTransform
+Transforming play-services-base-18.1.0.aar (com.google.android.gms:play-services-base:18.1.0) with AarTransform
+Transforming play-services-base-18.1.0.aar (com.google.android.gms:play-services-base:18.1.0) with ExtractAarTransform
+Transforming play-services-base-18.1.0.aar (com.google.android.gms:play-services-base:18.1.0) with ExtractAarTransform
+Transforming common-18.9.0.aar (com.google.mlkit:common:18.9.0) with AarTransform
+Transforming play-services-base-18.1.0.aar (com.google.android.gms:play-services-base:18.1.0) with AarTransform
+Transforming common-18.9.0.aar (com.google.mlkit:common:18.9.0) with AarTransform
+Transforming common-18.9.0.aar (com.google.mlkit:common:18.9.0) with AarTransform
+Transforming vision-interfaces-16.2.0.aar (com.google.mlkit:vision-interfaces:16.2.0) with ExtractAarTransform
+Transforming vision-interfaces-16.2.0.aar (com.google.mlkit:vision-interfaces:16.2.0) with ExtractAarTransform
+Transforming play-services-base-18.1.0.aar (com.google.android.gms:play-services-base:18.1.0) with AarTransform
+Transforming play-services-tasks-18.0.2.aar (com.google.android.gms:play-services-tasks:18.0.2) with ExtractAarTransform
+Transforming play-services-tasks-18.0.2.aar (com.google.android.gms:play-services-tasks:18.0.2) with ExtractAarTransform
+Transforming play-services-base-18.1.0.aar (com.google.android.gms:play-services-base:18.1.0) with AarTransform
+Transforming play-services-tasks-18.0.2.aar (com.google.android.gms:play-services-tasks:18.0.2) with AarTransform
+Transforming play-services-tasks-18.0.2.aar (com.google.android.gms:play-services-tasks:18.0.2) with AarTransform
+Transforming play-services-base-18.1.0.aar (com.google.android.gms:play-services-base:18.1.0) with ExtractAarTransform
+Transforming play-services-base-18.1.0.aar (com.google.android.gms:play-services-base:18.1.0) with ExtractAarTransform
+Transforming play-services-base-18.1.0.aar (com.google.android.gms:play-services-base:18.1.0) with AarTransform
+Transforming play-services-base-18.1.0.aar (com.google.android.gms:play-services-base:18.1.0) with AarTransform
+Transforming play-services-basement-18.1.0.aar (com.google.android.gms:play-services-basement:18.1.0) with ExtractAarTransform
+Transforming play-services-basement-18.1.0.aar (com.google.android.gms:play-services-basement:18.1.0) with ExtractAarTransform
+Transforming play-services-basement-18.1.0.aar (com.google.android.gms:play-services-basement:18.1.0) with AarTransform
+Transforming play-services-basement-18.1.0.aar (com.google.android.gms:play-services-basement:18.1.0) with ExtractAarTransform
+Transforming play-services-base-18.1.0.aar (com.google.android.gms:play-services-base:18.1.0) with AarTransform
+Transforming play-services-tasks-18.0.2.aar (com.google.android.gms:play-services-tasks:18.0.2) with ExtractAarTransform
+Transforming play-services-tasks-18.0.2.aar (com.google.android.gms:play-services-tasks:18.0.2) with ExtractAarTransform
+Transforming play-services-tasks-18.0.2.aar (com.google.android.gms:play-services-tasks:18.0.2) with ExtractAarTransform
+Transforming vision-interfaces-16.2.0.aar (com.google.mlkit:vision-interfaces:16.2.0) with AarTransform
+Transforming play-services-tasks-18.0.2.aar (com.google.android.gms:play-services-tasks:18.0.2) with AarTransform
+Transforming play-services-tasks-18.0.2.aar (com.google.android.gms:play-services-tasks:18.0.2) with AarTransform
+Transforming fragment-1.5.4.aar (androidx.fragment:fragment:1.5.4) with ExtractAarTransform
+Transforming vision-interfaces-16.2.0.aar (com.google.mlkit:vision-interfaces:16.2.0) with AarTransform
+Transforming activity-1.8.0.aar (androidx.activity:activity:1.8.0) with ExtractAarTransform
+Transforming fragment-1.5.4.aar (androidx.fragment:fragment:1.5.4) with AarTransform
+Transforming fragment-1.5.4.aar (androidx.fragment:fragment:1.5.4) with ExtractAarTransform
+Transforming savedstate-1.2.1.aar (androidx.savedstate:savedstate:1.2.1) with ExtractAarTransform
+Transforming fragment-1.5.4.aar (androidx.fragment:fragment:1.5.4) with AarTransform
+Transforming savedstate-1.2.1.aar (androidx.savedstate:savedstate:1.2.1) with AarTransform
+Transforming work-runtime-ktx-2.9.0.aar (androidx.work:work-runtime-ktx:2.9.0) with ExtractAarTransform
+Transforming fragment-1.5.4.aar (androidx.fragment:fragment:1.5.4) with ExtractAarTransform
+Transforming work-runtime-ktx-2.9.0.aar (androidx.work:work-runtime-ktx:2.9.0) with AarTransform
+Transforming fragment-1.5.4.aar (androidx.fragment:fragment:1.5.4) with AarTransform
+Transforming transition-1.5.0.aar (androidx.transition:transition:1.5.0) with ExtractAarTransform
+Transforming dynamicanimation-1.0.0.aar (androidx.dynamicanimation:dynamicanimation:1.0.0) with ExtractAarTransform
+Transforming dynamicanimation-1.0.0.aar (androidx.dynamicanimation:dynamicanimation:1.0.0) with AarTransform
+Transforming legacy-support-core-utils-1.0.0.aar (androidx.legacy:legacy-support-core-utils:1.0.0) with ExtractAarTransform
+Transforming legacy-support-core-utils-1.0.0.aar (androidx.legacy:legacy-support-core-utils:1.0.0) with AarTransform
+Transforming loader-1.0.0.aar (androidx.loader:loader:1.0.0) with ExtractAarTransform
+Transforming loader-1.0.0.aar (androidx.loader:loader:1.0.0) with AarTransform
+Transforming loader-1.0.0.aar (androidx.loader:loader:1.0.0) with ExtractAarTransform
+Transforming loader-1.0.0.aar (androidx.loader:loader:1.0.0) with AarTransform
+Transforming emoji2-views-helper-1.3.0.aar (androidx.emoji2:emoji2-views-helper:1.3.0) with ExtractAarTransform
+Transforming emoji2-views-helper-1.3.0.aar (androidx.emoji2:emoji2-views-helper:1.3.0) with AarTransform
+Transforming emoji2-1.3.0.aar (androidx.emoji2:emoji2:1.3.0) with ExtractAarTransform
+Transforming emoji2-1.3.0.aar (androidx.emoji2:emoji2:1.3.0) with AarTransform
+Transforming lifecycle-service-2.6.2.aar (androidx.lifecycle:lifecycle-service:2.6.2) with ExtractAarTransform
+Transforming lifecycle-service-2.6.2.aar (androidx.lifecycle:lifecycle-service:2.6.2) with AarTransform
+Transforming lifecycle-viewmodel-2.6.2.aar (androidx.lifecycle:lifecycle-viewmodel:2.6.2) with ExtractAarTransform
+Transforming lifecycle-viewmodel-2.6.2.aar (androidx.lifecycle:lifecycle-viewmodel:2.6.2) with AarTransform
+Transforming lifecycle-viewmodel-2.6.2.aar (androidx.lifecycle:lifecycle-viewmodel:2.6.2) with ExtractAarTransform
+Transforming fragment-1.5.4.aar (androidx.fragment:fragment:1.5.4) with ExtractAarTransform
+Transforming lifecycle-viewmodel-2.6.2.aar (androidx.lifecycle:lifecycle-viewmodel:2.6.2) with AarTransform
+Transforming play-services-tasks-18.0.2.aar (com.google.android.gms:play-services-tasks:18.0.2) with AarTransform
+Transforming play-services-basement-18.1.0.aar (com.google.android.gms:play-services-basement:18.1.0) with AarTransform
+Transforming fragment-1.5.4.aar (androidx.fragment:fragment:1.5.4) with AarTransform
+Transforming play-services-basement-18.1.0.aar (com.google.android.gms:play-services-basement:18.1.0) with AarTransform
+Transforming play-services-basement-18.1.0.aar (com.google.android.gms:play-services-basement:18.1.0) with ExtractAarTransform
+Transforming lifecycle-runtime-2.6.2.aar (androidx.lifecycle:lifecycle-runtime:2.6.2) with ExtractAarTransform
+Transforming lifecycle-livedata-2.6.2.aar (androidx.lifecycle:lifecycle-livedata:2.6.2) with ExtractAarTransform
+Transforming lifecycle-livedata-core-2.6.2.aar (androidx.lifecycle:lifecycle-livedata-core:2.6.2) with ExtractAarTransform
+Transforming lifecycle-livedata-2.6.2.aar (androidx.lifecycle:lifecycle-livedata:2.6.2) with ExtractAarTransform
+Transforming lifecycle-process-2.6.2.aar (androidx.lifecycle:lifecycle-process:2.6.2) with ExtractAarTransform
+Transforming transition-1.5.0.aar (androidx.transition:transition:1.5.0) with AarTransform
+Transforming lifecycle-process-2.6.2.aar (androidx.lifecycle:lifecycle-process:2.6.2) with AarTransform
+Transforming work-runtime-2.9.0.aar (androidx.work:work-runtime:2.9.0) with ExtractAarTransform
+Transforming activity-1.8.0.aar (androidx.activity:activity:1.8.0) with AarTransform
+Transforming drawerlayout-1.1.1.aar (androidx.drawerlayout:drawerlayout:1.1.1) with ExtractAarTransform
+Transforming core-ktx-1.13.0.aar (androidx.core:core-ktx:1.13.0) with ExtractAarTransform
+Transforming lifecycle-livedata-2.6.2.aar (androidx.lifecycle:lifecycle-livedata:2.6.2) with AarTransform
+Transforming lifecycle-livedata-2.6.2.aar (androidx.lifecycle:lifecycle-livedata:2.6.2) with AarTransform
+Transforming lifecycle-livedata-core-2.6.2.aar (androidx.lifecycle:lifecycle-livedata-core:2.6.2) with AarTransform
+Transforming vectordrawable-1.1.0.aar (androidx.vectordrawable:vectordrawable:1.1.0) with ExtractAarTransform
+Transforming vectordrawable-1.1.0.aar (androidx.vectordrawable:vectordrawable:1.1.0) with AarTransform
+Transforming vectordrawable-1.1.0.aar (androidx.vectordrawable:vectordrawable:1.1.0) with ExtractAarTransform
+Transforming viewpager-1.0.0.aar (androidx.viewpager:viewpager:1.0.0) with ExtractAarTransform
+Transforming viewpager-1.0.0.aar (androidx.viewpager:viewpager:1.0.0) with AarTransform
+Transforming recyclerview-1.1.0.aar (androidx.recyclerview:recyclerview:1.1.0) with ExtractAarTransform
+Transforming recyclerview-1.1.0.aar (androidx.recyclerview:recyclerview:1.1.0) with AarTransform
+Transforming recyclerview-1.1.0.aar (androidx.recyclerview:recyclerview:1.1.0) with ExtractAarTransform
+Transforming recyclerview-1.1.0.aar (androidx.recyclerview:recyclerview:1.1.0) with AarTransform
+Transforming customview-1.1.0.aar (androidx.customview:customview:1.1.0) with ExtractAarTransform
+Transforming customview-1.1.0.aar (androidx.customview:customview:1.1.0) with AarTransform
+Transforming vectordrawable-1.1.0.aar (androidx.vectordrawable:vectordrawable:1.1.0) with AarTransform
+Transforming lifecycle-runtime-2.6.2.aar (androidx.lifecycle:lifecycle-runtime:2.6.2) with AarTransform
+Transforming core-1.13.0.aar (androidx.core:core:1.13.0) with ExtractAarTransform
+Transforming play-services-basement-18.1.0.aar (com.google.android.gms:play-services-basement:18.1.0) with AarTransform
+Transforming core-1.13.0.aar (androidx.core:core:1.13.0) with ExtractAarTransform
+Transforming core-1.13.0.aar (androidx.core:core:1.13.0) with AarTransform
+Transforming lifecycle-viewmodel-savedstate-2.6.2.aar (androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2) with ExtractAarTransform
+Transforming lifecycle-viewmodel-savedstate-2.6.2.aar (androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2) with AarTransform
+Transforming core-1.13.0.aar (androidx.core:core:1.13.0) with ExtractAarTransform
+Transforming room-ktx-2.5.0.aar (androidx.room:room-ktx:2.5.0) with ExtractAarTransform
+Transforming room-ktx-2.5.0.aar (androidx.room:room-ktx:2.5.0) with AarTransform
+Transforming core-1.13.0.aar (androidx.core:core:1.13.0) with AarTransform
+Transforming core-1.13.0.aar (androidx.core:core:1.13.0) with AarTransform
+Transforming core-1.13.0.aar (androidx.core:core:1.13.0) with ExtractAarTransform
+Transforming core-1.13.0.aar (androidx.core:core:1.13.0) with AarTransform
+Transforming vectordrawable-animated-1.1.0.aar (androidx.vectordrawable:vectordrawable-animated:1.1.0) with ExtractAarTransform
+Transforming vectordrawable-animated-1.1.0.aar (androidx.vectordrawable:vectordrawable-animated:1.1.0) with AarTransform
+Transforming drawerlayout-1.1.1.aar (androidx.drawerlayout:drawerlayout:1.1.1) with AarTransform
+Transforming annotation-experimental-1.4.0.aar (androidx.annotation:annotation-experimental:1.4.0) with ExtractAarTransform
+Transforming core-ktx-1.13.0.aar (androidx.core:core-ktx:1.13.0) with AarTransform
+Transforming sqlite-framework-2.3.0.aar (androidx.sqlite:sqlite-framework:2.3.0) with ExtractAarTransform
+Transforming sqlite-framework-2.3.0.aar (androidx.sqlite:sqlite-framework:2.3.0) with AarTransform
+Transforming coordinatorlayout-1.1.0.aar (androidx.coordinatorlayout:coordinatorlayout:1.1.0) with ExtractAarTransform
+Transforming coordinatorlayout-1.1.0.aar (androidx.coordinatorlayout:coordinatorlayout:1.1.0) with AarTransform
+Transforming work-runtime-2.9.0.aar (androidx.work:work-runtime:2.9.0) with AarTransform
+Transforming exifinterface-1.3.7.aar (androidx.exifinterface:exifinterface:1.3.7) with ExtractAarTransform
+Transforming exifinterface-1.3.7.aar (androidx.exifinterface:exifinterface:1.3.7) with AarTransform
+Transforming exifinterface-1.3.7.aar (androidx.exifinterface:exifinterface:1.3.7) with ExtractAarTransform
+Transforming annotation-experimental-1.4.0.aar (androidx.annotation:annotation-experimental:1.4.0) with AarTransform
+Transforming cursoradapter-1.0.0.aar (androidx.cursoradapter:cursoradapter:1.0.0) with ExtractAarTransform
+Transforming exifinterface-1.3.7.aar (androidx.exifinterface:exifinterface:1.3.7) with AarTransform
+Transforming interpolator-1.0.0.aar (androidx.interpolator:interpolator:1.0.0) with ExtractAarTransform
+Transforming interpolator-1.0.0.aar (androidx.interpolator:interpolator:1.0.0) with AarTransform
+Transforming profileinstaller-1.3.1.aar (androidx.profileinstaller:profileinstaller:1.3.1) with ExtractAarTransform
+Transforming profileinstaller-1.3.1.aar (androidx.profileinstaller:profileinstaller:1.3.1) with AarTransform
+Transforming interpolator-1.0.0.aar (androidx.interpolator:interpolator:1.0.0) with ExtractAarTransform
+Transforming interpolator-1.0.0.aar (androidx.interpolator:interpolator:1.0.0) with AarTransform
+Transforming room-runtime-2.5.0.aar (androidx.room:room-runtime:2.5.0) with ExtractAarTransform
+Transforming cardview-1.0.0.aar (androidx.cardview:cardview:1.0.0) with ExtractAarTransform
+Transforming cardview-1.0.0.aar (androidx.cardview:cardview:1.0.0) with AarTransform
+Transforming room-runtime-2.5.0.aar (androidx.room:room-runtime:2.5.0) with AarTransform
+Transforming cursoradapter-1.0.0.aar (androidx.cursoradapter:cursoradapter:1.0.0) with AarTransform
+Transforming versionedparcelable-1.1.1.aar (androidx.versionedparcelable:versionedparcelable:1.1.1) with ExtractAarTransform
+Transforming versionedparcelable-1.1.1.aar (androidx.versionedparcelable:versionedparcelable:1.1.1) with AarTransform
+Transforming startup-runtime-1.1.1.aar (androidx.startup:startup-runtime:1.1.1) with ExtractAarTransform
+Transforming startup-runtime-1.1.1.aar (androidx.startup:startup-runtime:1.1.1) with AarTransform
+Transforming tracing-1.0.0.aar (androidx.tracing:tracing:1.0.0) with ExtractAarTransform
+Transforming tracing-1.0.0.aar (androidx.tracing:tracing:1.0.0) with AarTransform
+Transforming transport-backend-cct-2.3.3.aar (com.google.android.datatransport:transport-backend-cct:2.3.3) with ExtractAarTransform
+Transforming transport-backend-cct-2.3.3.aar (com.google.android.datatransport:transport-backend-cct:2.3.3) with AarTransform
+Transforming transport-runtime-2.2.6.aar (com.google.android.datatransport:transport-runtime:2.2.6) with ExtractAarTransform
+Transforming transport-runtime-2.2.6.aar (com.google.android.datatransport:transport-runtime:2.2.6) with AarTransform
+Transforming transport-backend-cct-2.3.3.aar (com.google.android.datatransport:transport-backend-cct:2.3.3) with ExtractAarTransform
+Transforming transport-backend-cct-2.3.3.aar (com.google.android.datatransport:transport-backend-cct:2.3.3) with AarTransform
+Transforming transport-backend-cct-2.3.3.aar (com.google.android.datatransport:transport-backend-cct:2.3.3) with ExtractAarTransform
+Transforming transport-api-2.2.1.aar (com.google.android.datatransport:transport-api:2.2.1) with ExtractAarTransform
+Transforming transport-backend-cct-2.3.3.aar (com.google.android.datatransport:transport-backend-cct:2.3.3) with ExtractAarTransform
+Transforming transport-backend-cct-2.3.3.aar (com.google.android.datatransport:transport-backend-cct:2.3.3) with AarTransform
+Transforming transport-api-2.2.1.aar (com.google.android.datatransport:transport-api:2.2.1) with ExtractAarTransform
+Transforming transport-api-2.2.1.aar (com.google.android.datatransport:transport-api:2.2.1) with AarTransform
+Transforming transport-api-2.2.1.aar (com.google.android.datatransport:transport-api:2.2.1) with AarTransform
+Transforming transport-backend-cct-2.3.3.aar (com.google.android.datatransport:transport-backend-cct:2.3.3) with AarTransform
+Transforming transport-runtime-2.2.6.aar (com.google.android.datatransport:transport-runtime:2.2.6) with ExtractAarTransform
+Transforming transport-api-2.2.1.aar (com.google.android.datatransport:transport-api:2.2.1) with ExtractAarTransform
+Transforming transport-api-2.2.1.aar (com.google.android.datatransport:transport-api:2.2.1) with AarTransform
+Transforming transport-runtime-2.2.6.aar (com.google.android.datatransport:transport-runtime:2.2.6) with AarTransform
+Transforming transport-runtime-2.2.6.aar (com.google.android.datatransport:transport-runtime:2.2.6) with ExtractAarTransform
+Transforming transport-runtime-2.2.6.aar (com.google.android.datatransport:transport-runtime:2.2.6) with ExtractAarTransform
+Transforming firebase-components-16.1.0.aar (com.google.firebase:firebase-components:16.1.0) with ExtractAarTransform
+Transforming firebase-encoders-json-17.1.0.aar (com.google.firebase:firebase-encoders-json:17.1.0) with ExtractAarTransform
+Transforming firebase-encoders-json-17.1.0.aar (com.google.firebase:firebase-encoders-json:17.1.0) with AarTransform
+Transforming transport-api-2.2.1.aar (com.google.android.datatransport:transport-api:2.2.1) with ExtractAarTransform
+Transforming firebase-components-16.1.0.aar (com.google.firebase:firebase-components:16.1.0) with AarTransform
+Transforming core-runtime-2.2.0.aar (androidx.arch.core:core-runtime:2.2.0) with ExtractAarTransform
+Transforming firebase-components-16.1.0.aar (com.google.firebase:firebase-components:16.1.0) with ExtractAarTransform
+Transforming transport-runtime-2.2.6.aar (com.google.android.datatransport:transport-runtime:2.2.6) with ExtractAarTransform
+Transforming firebase-components-16.1.0.aar (com.google.firebase:firebase-components:16.1.0) with AarTransform
+Transforming transport-api-2.2.1.aar (com.google.android.datatransport:transport-api:2.2.1) with ExtractAarTransform
+Transforming transport-api-2.2.1.aar (com.google.android.datatransport:transport-api:2.2.1) with AarTransform
+Transforming firebase-components-16.1.0.aar (com.google.firebase:firebase-components:16.1.0) with ExtractAarTransform
+Transforming localbroadcastmanager-1.0.0.aar (androidx.localbroadcastmanager:localbroadcastmanager:1.0.0) with ExtractAarTransform
+Transforming firebase-components-16.1.0.aar (com.google.firebase:firebase-components:16.1.0) with AarTransform
+Transforming core-runtime-2.2.0.aar (androidx.arch.core:core-runtime:2.2.0) with AarTransform
+Transforming localbroadcastmanager-1.0.0.aar (androidx.localbroadcastmanager:localbroadcastmanager:1.0.0) with AarTransform
+Transforming print-1.0.0.aar (androidx.print:print:1.0.0) with ExtractAarTransform
+Transforming image-1.0.0-beta1.aar (com.google.android.odml:image:1.0.0-beta1) with ExtractAarTransform
+Transforming transport-api-2.2.1.aar (com.google.android.datatransport:transport-api:2.2.1) with AarTransform
+Transforming image-1.0.0-beta1.aar (com.google.android.odml:image:1.0.0-beta1) with AarTransform
+Transforming image-1.0.0-beta1.aar (com.google.android.odml:image:1.0.0-beta1) with ExtractAarTransform
+Transforming print-1.0.0.aar (androidx.print:print:1.0.0) with AarTransform
+Transforming firebase-components-16.1.0.aar (com.google.firebase:firebase-components:16.1.0) with ExtractAarTransform
+Transforming firebase-components-16.1.0.aar (com.google.firebase:firebase-components:16.1.0) with AarTransform
+Transforming transport-runtime-2.2.6.aar (com.google.android.datatransport:transport-runtime:2.2.6) with AarTransform
+Transforming transport-runtime-2.2.6.aar (com.google.android.datatransport:transport-runtime:2.2.6) with AarTransform
+Transforming sqlite-2.3.0.aar (androidx.sqlite:sqlite:2.3.0) with ExtractAarTransform
+Transforming sqlite-2.3.0.aar (androidx.sqlite:sqlite:2.3.0) with AarTransform
+Transforming image-1.0.0-beta1.aar (com.google.android.odml:image:1.0.0-beta1) with AarTransform
+Transforming image-1.0.0-beta1.aar (com.google.android.odml:image:1.0.0-beta1) with ExtractAarTransform
+Transforming transport-runtime-2.2.6.aar (com.google.android.datatransport:transport-runtime:2.2.6) with AarTransform
+Transforming documentfile-1.0.0.aar (androidx.documentfile:documentfile:1.0.0) with ExtractAarTransform
+Transforming image-1.0.0-beta1.aar (com.google.android.odml:image:1.0.0-beta1) with AarTransform
+Transforming documentfile-1.0.0.aar (androidx.documentfile:documentfile:1.0.0) with AarTransform
+Caching disabled for task ':app:checkDebugAarMetadata' because:
+  Build cache is disabled
+Skipping task ':app:checkDebugAarMetadata' as it is up-to-date.
+Resolve mutations for :app:generateDebugResValues (Thread[Execution worker Thread 8,5,main]) started.
+:app:generateDebugResValues (Thread[Execution worker Thread 8,5,main]) started.
+
+> Task :app:generateDebugResValues UP-TO-DATE
+Caching disabled for task ':app:generateDebugResValues' because:
+  Build cache is disabled
+Skipping task ':app:generateDebugResValues' as it is up-to-date.
+Resolve mutations for :app:mapDebugSourceSetPaths (Thread[Execution worker Thread 8,5,main]) started.
+:app:mapDebugSourceSetPaths (Thread[Execution worker Thread 8,5,main]) started.
+
+> Task :app:mapDebugSourceSetPaths UP-TO-DATE
+Transforming material-1.12.0.aar (com.google.android.material:material:1.12.0) with ExtractAarTransform
+Transforming material-1.12.0.aar (com.google.android.material:material:1.12.0) with AarTransform
+Transforming constraintlayout-2.1.4.aar (androidx.constraintlayout:constraintlayout:2.1.4) with ExtractAarTransform
+Transforming constraintlayout-2.1.4.aar (androidx.constraintlayout:constraintlayout:2.1.4) with AarTransform
+Transforming camera-video-1.3.4.aar (androidx.camera:camera-video:1.3.4) with ExtractAarTransform
+Transforming camera-video-1.3.4.aar (androidx.camera:camera-video:1.3.4) with AarTransform
+Transforming camera-lifecycle-1.3.4.aar (androidx.camera:camera-lifecycle:1.3.4) with ExtractAarTransform
+Transforming camera-lifecycle-1.3.4.aar (androidx.camera:camera-lifecycle:1.3.4) with AarTransform
+Transforming camera-camera2-1.3.4.aar (androidx.camera:camera-camera2:1.3.4) with ExtractAarTransform
+Transforming camera-camera2-1.3.4.aar (androidx.camera:camera-camera2:1.3.4) with AarTransform
+Transforming camera-core-1.3.4.aar (androidx.camera:camera-core:1.3.4) with ExtractAarTransform
+Transforming camera-core-1.3.4.aar (androidx.camera:camera-core:1.3.4) with AarTransform
+Transforming camera-view-1.3.4.aar (androidx.camera:camera-view:1.3.4) with ExtractAarTransform
+Transforming camera-view-1.3.4.aar (androidx.camera:camera-view:1.3.4) with AarTransform
+Transforming appcompat-resources-1.7.0.aar (androidx.appcompat:appcompat-resources:1.7.0) with ExtractAarTransform
+Transforming appcompat-resources-1.7.0.aar (androidx.appcompat:appcompat-resources:1.7.0) with AarTransform
+Transforming appcompat-1.7.0.aar (androidx.appcompat:appcompat:1.7.0) with ExtractAarTransform
+Transforming appcompat-1.7.0.aar (androidx.appcompat:appcompat:1.7.0) with AarTransform
+Transforming viewpager2-1.0.0.aar (androidx.viewpager2:viewpager2:1.0.0) with ExtractAarTransform
+Transforming viewpager2-1.0.0.aar (androidx.viewpager2:viewpager2:1.0.0) with AarTransform
+Transforming barcode-scanning-17.2.0.aar (com.google.mlkit:barcode-scanning:17.2.0) with ExtractAarTransform
+Transforming barcode-scanning-17.2.0.aar (com.google.mlkit:barcode-scanning:17.2.0) with AarTransform
+Transforming text-recognition-16.0.0.aar (com.google.mlkit:text-recognition:16.0.0) with ExtractAarTransform
+Transforming text-recognition-16.0.0.aar (com.google.mlkit:text-recognition:16.0.0) with AarTransform
+Transforming play-services-mlkit-barcode-scanning-18.3.0.aar (com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.0) with ExtractAarTransform
+Transforming play-services-mlkit-barcode-scanning-18.3.0.aar (com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.0) with AarTransform
+Transforming barcode-scanning-common-17.0.0.aar (com.google.mlkit:barcode-scanning-common:17.0.0) with ExtractAarTransform
+Transforming barcode-scanning-common-17.0.0.aar (com.google.mlkit:barcode-scanning-common:17.0.0) with AarTransform
+Transforming text-recognition-bundled-common-16.0.0.aar (com.google.mlkit:text-recognition-bundled-common:16.0.0) with ExtractAarTransform
+Transforming text-recognition-bundled-common-16.0.0.aar (com.google.mlkit:text-recognition-bundled-common:16.0.0) with AarTransform
+Transforming play-services-mlkit-text-recognition-19.0.0.aar (com.google.android.gms:play-services-mlkit-text-recognition:19.0.0) with ExtractAarTransform
+Transforming play-services-mlkit-text-recognition-19.0.0.aar (com.google.android.gms:play-services-mlkit-text-recognition:19.0.0) with AarTransform
+Transforming play-services-mlkit-text-recognition-common-19.0.0.aar (com.google.android.gms:play-services-mlkit-text-recognition-common:19.0.0) with ExtractAarTransform
+Transforming play-services-mlkit-text-recognition-common-19.0.0.aar (com.google.android.gms:play-services-mlkit-text-recognition-common:19.0.0) with AarTransform
+Transforming vision-common-17.3.0.aar (com.google.mlkit:vision-common:17.3.0) with ExtractAarTransform
+Transforming vision-common-17.3.0.aar (com.google.mlkit:vision-common:17.3.0) with AarTransform
+Transforming common-18.9.0.aar (com.google.mlkit:common:18.9.0) with ExtractAarTransform
+Transforming common-18.9.0.aar (com.google.mlkit:common:18.9.0) with AarTransform
+Transforming play-services-base-18.1.0.aar (com.google.android.gms:play-services-base:18.1.0) with ExtractAarTransform
+Transforming play-services-base-18.1.0.aar (com.google.android.gms:play-services-base:18.1.0) with AarTransform
+Transforming vision-interfaces-16.2.0.aar (com.google.mlkit:vision-interfaces:16.2.0) with ExtractAarTransform
+Transforming vision-interfaces-16.2.0.aar (com.google.mlkit:vision-interfaces:16.2.0) with AarTransform
+Transforming play-services-tasks-18.0.2.aar (com.google.android.gms:play-services-tasks:18.0.2) with ExtractAarTransform
+Transforming play-services-tasks-18.0.2.aar (com.google.android.gms:play-services-tasks:18.0.2) with AarTransform
+Transforming play-services-basement-18.1.0.aar (com.google.android.gms:play-services-basement:18.1.0) with ExtractAarTransform
+Transforming play-services-basement-18.1.0.aar (com.google.android.gms:play-services-basement:18.1.0) with AarTransform
+Transforming fragment-1.5.4.aar (androidx.fragment:fragment:1.5.4) with ExtractAarTransform
+Transforming fragment-1.5.4.aar (androidx.fragment:fragment:1.5.4) with AarTransform
+Transforming fragment-1.5.4.aar (androidx.fragment:fragment:1.5.4) with ExtractAarTransform
+Transforming fragment-1.5.4.aar (androidx.fragment:fragment:1.5.4) with AarTransform
+Transforming activity-1.8.0.aar (androidx.activity:activity:1.8.0) with ExtractAarTransform
+Transforming activity-1.8.0.aar (androidx.activity:activity:1.8.0) with AarTransform
+Transforming savedstate-1.2.1.aar (androidx.savedstate:savedstate:1.2.1) with ExtractAarTransform
+Transforming savedstate-1.2.1.aar (androidx.savedstate:savedstate:1.2.1) with AarTransform
+Transforming work-runtime-ktx-2.9.0.aar (androidx.work:work-runtime-ktx:2.9.0) with ExtractAarTransform
+Transforming work-runtime-ktx-2.9.0.aar (androidx.work:work-runtime-ktx:2.9.0) with AarTransform
+Transforming work-runtime-2.9.0.aar (androidx.work:work-runtime:2.9.0) with ExtractAarTransform
+Transforming work-runtime-2.9.0.aar (androidx.work:work-runtime:2.9.0) with AarTransform
+Transforming transition-1.5.0.aar (androidx.transition:transition:1.5.0) with ExtractAarTransform
+Transforming transition-1.5.0.aar (androidx.transition:transition:1.5.0) with AarTransform
+Transforming dynamicanimation-1.0.0.aar (androidx.dynamicanimation:dynamicanimation:1.0.0) with ExtractAarTransform
+Transforming dynamicanimation-1.0.0.aar (androidx.dynamicanimation:dynamicanimation:1.0.0) with AarTransform
+Transforming legacy-support-core-utils-1.0.0.aar (androidx.legacy:legacy-support-core-utils:1.0.0) with ExtractAarTransform
+Transforming legacy-support-core-utils-1.0.0.aar (androidx.legacy:legacy-support-core-utils:1.0.0) with AarTransform
+Transforming loader-1.0.0.aar (androidx.loader:loader:1.0.0) with ExtractAarTransform
+Transforming loader-1.0.0.aar (androidx.loader:loader:1.0.0) with AarTransform
+Transforming loader-1.0.0.aar (androidx.loader:loader:1.0.0) with ExtractAarTransform
+Transforming loader-1.0.0.aar (androidx.loader:loader:1.0.0) with AarTransform
+Transforming emoji2-views-helper-1.3.0.aar (androidx.emoji2:emoji2-views-helper:1.3.0) with ExtractAarTransform
+Transforming emoji2-views-helper-1.3.0.aar (androidx.emoji2:emoji2-views-helper:1.3.0) with AarTransform
+Transforming emoji2-1.3.0.aar (androidx.emoji2:emoji2:1.3.0) with ExtractAarTransform
+Transforming emoji2-1.3.0.aar (androidx.emoji2:emoji2:1.3.0) with AarTransform
+Transforming lifecycle-service-2.6.2.aar (androidx.lifecycle:lifecycle-service:2.6.2) with ExtractAarTransform
+Transforming lifecycle-service-2.6.2.aar (androidx.lifecycle:lifecycle-service:2.6.2) with AarTransform
+Transforming lifecycle-viewmodel-2.6.2.aar (androidx.lifecycle:lifecycle-viewmodel:2.6.2) with ExtractAarTransform
+Transforming lifecycle-viewmodel-2.6.2.aar (androidx.lifecycle:lifecycle-viewmodel:2.6.2) with AarTransform
+Transforming lifecycle-viewmodel-2.6.2.aar (androidx.lifecycle:lifecycle-viewmodel:2.6.2) with ExtractAarTransform
+Transforming lifecycle-viewmodel-2.6.2.aar (androidx.lifecycle:lifecycle-viewmodel:2.6.2) with AarTransform
+Transforming lifecycle-process-2.6.2.aar (androidx.lifecycle:lifecycle-process:2.6.2) with ExtractAarTransform
+Transforming lifecycle-process-2.6.2.aar (androidx.lifecycle:lifecycle-process:2.6.2) with AarTransform
+Transforming lifecycle-livedata-core-2.6.2.aar (androidx.lifecycle:lifecycle-livedata-core:2.6.2) with ExtractAarTransform
+Transforming lifecycle-livedata-core-2.6.2.aar (androidx.lifecycle:lifecycle-livedata-core:2.6.2) with AarTransform
+Transforming lifecycle-livedata-2.6.2.aar (androidx.lifecycle:lifecycle-livedata:2.6.2) with ExtractAarTransform
+Transforming lifecycle-livedata-2.6.2.aar (androidx.lifecycle:lifecycle-livedata:2.6.2) with AarTransform
+Transforming lifecycle-livedata-2.6.2.aar (androidx.lifecycle:lifecycle-livedata:2.6.2) with ExtractAarTransform
+Transforming lifecycle-livedata-2.6.2.aar (androidx.lifecycle:lifecycle-livedata:2.6.2) with AarTransform
+Transforming lifecycle-runtime-2.6.2.aar (androidx.lifecycle:lifecycle-runtime:2.6.2) with ExtractAarTransform
+Transforming lifecycle-runtime-2.6.2.aar (androidx.lifecycle:lifecycle-runtime:2.6.2) with AarTransform
+Transforming lifecycle-viewmodel-savedstate-2.6.2.aar (androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2) with ExtractAarTransform
+Transforming lifecycle-viewmodel-savedstate-2.6.2.aar (androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2) with AarTransform
+Transforming core-ktx-1.13.0.aar (androidx.core:core-ktx:1.13.0) with ExtractAarTransform
+Transforming core-ktx-1.13.0.aar (androidx.core:core-ktx:1.13.0) with AarTransform
+Transforming drawerlayout-1.1.1.aar (androidx.drawerlayout:drawerlayout:1.1.1) with ExtractAarTransform
+Transforming drawerlayout-1.1.1.aar (androidx.drawerlayout:drawerlayout:1.1.1) with AarTransform
+Transforming coordinatorlayout-1.1.0.aar (androidx.coordinatorlayout:coordinatorlayout:1.1.0) with ExtractAarTransform
+Transforming coordinatorlayout-1.1.0.aar (androidx.coordinatorlayout:coordinatorlayout:1.1.0) with AarTransform
+Transforming vectordrawable-animated-1.1.0.aar (androidx.vectordrawable:vectordrawable-animated:1.1.0) with ExtractAarTransform
+Transforming vectordrawable-animated-1.1.0.aar (androidx.vectordrawable:vectordrawable-animated:1.1.0) with AarTransform
+Transforming vectordrawable-1.1.0.aar (androidx.vectordrawable:vectordrawable:1.1.0) with ExtractAarTransform
+Transforming vectordrawable-1.1.0.aar (androidx.vectordrawable:vectordrawable:1.1.0) with AarTransform
+Transforming vectordrawable-1.1.0.aar (androidx.vectordrawable:vectordrawable:1.1.0) with ExtractAarTransform
+Transforming vectordrawable-1.1.0.aar (androidx.vectordrawable:vectordrawable:1.1.0) with AarTransform
+Transforming viewpager-1.0.0.aar (androidx.viewpager:viewpager:1.0.0) with ExtractAarTransform
+Transforming viewpager-1.0.0.aar (androidx.viewpager:viewpager:1.0.0) with AarTransform
+Transforming recyclerview-1.1.0.aar (androidx.recyclerview:recyclerview:1.1.0) with ExtractAarTransform
+Transforming recyclerview-1.1.0.aar (androidx.recyclerview:recyclerview:1.1.0) with AarTransform
+Transforming recyclerview-1.1.0.aar (androidx.recyclerview:recyclerview:1.1.0) with ExtractAarTransform
+Transforming recyclerview-1.1.0.aar (androidx.recyclerview:recyclerview:1.1.0) with AarTransform
+Transforming customview-1.1.0.aar (androidx.customview:customview:1.1.0) with ExtractAarTransform
+Transforming customview-1.1.0.aar (androidx.customview:customview:1.1.0) with AarTransform
+Transforming core-1.13.0.aar (androidx.core:core:1.13.0) with ExtractAarTransform
+Transforming core-1.13.0.aar (androidx.core:core:1.13.0) with AarTransform
+Transforming core-1.13.0.aar (androidx.core:core:1.13.0) with ExtractAarTransform
+Transforming core-1.13.0.aar (androidx.core:core:1.13.0) with AarTransform
+Transforming room-ktx-2.5.0.aar (androidx.room:room-ktx:2.5.0) with ExtractAarTransform
+Transforming room-ktx-2.5.0.aar (androidx.room:room-ktx:2.5.0) with AarTransform
+Transforming room-runtime-2.5.0.aar (androidx.room:room-runtime:2.5.0) with ExtractAarTransform
+Transforming room-runtime-2.5.0.aar (androidx.room:room-runtime:2.5.0) with AarTransform
+Transforming annotation-experimental-1.4.0.aar (androidx.annotation:annotation-experimental:1.4.0) with ExtractAarTransform
+Transforming annotation-experimental-1.4.0.aar (androidx.annotation:annotation-experimental:1.4.0) with AarTransform
+Transforming sqlite-framework-2.3.0.aar (androidx.sqlite:sqlite-framework:2.3.0) with ExtractAarTransform
+Transforming sqlite-framework-2.3.0.aar (androidx.sqlite:sqlite-framework:2.3.0) with AarTransform
+Transforming exifinterface-1.3.7.aar (androidx.exifinterface:exifinterface:1.3.7) with ExtractAarTransform
+Transforming exifinterface-1.3.7.aar (androidx.exifinterface:exifinterface:1.3.7) with AarTransform
+Transforming exifinterface-1.3.7.aar (androidx.exifinterface:exifinterface:1.3.7) with ExtractAarTransform
+Transforming exifinterface-1.3.7.aar (androidx.exifinterface:exifinterface:1.3.7) with AarTransform
+Transforming cursoradapter-1.0.0.aar (androidx.cursoradapter:cursoradapter:1.0.0) with ExtractAarTransform
+Transforming cursoradapter-1.0.0.aar (androidx.cursoradapter:cursoradapter:1.0.0) with AarTransform
+Transforming profileinstaller-1.3.1.aar (androidx.profileinstaller:profileinstaller:1.3.1) with ExtractAarTransform
+Transforming profileinstaller-1.3.1.aar (androidx.profileinstaller:profileinstaller:1.3.1) with AarTransform
+Transforming cardview-1.0.0.aar (androidx.cardview:cardview:1.0.0) with ExtractAarTransform
+Transforming cardview-1.0.0.aar (androidx.cardview:cardview:1.0.0) with AarTransform
+Transforming interpolator-1.0.0.aar (androidx.interpolator:interpolator:1.0.0) with ExtractAarTransform
+Transforming interpolator-1.0.0.aar (androidx.interpolator:interpolator:1.0.0) with AarTransform
+Transforming interpolator-1.0.0.aar (androidx.interpolator:interpolator:1.0.0) with ExtractAarTransform
+Transforming interpolator-1.0.0.aar (androidx.interpolator:interpolator:1.0.0) with AarTransform
+Transforming versionedparcelable-1.1.1.aar (androidx.versionedparcelable:versionedparcelable:1.1.1) with ExtractAarTransform
+Transforming versionedparcelable-1.1.1.aar (androidx.versionedparcelable:versionedparcelable:1.1.1) with AarTransform
+Transforming startup-runtime-1.1.1.aar (androidx.startup:startup-runtime:1.1.1) with ExtractAarTransform
+Transforming startup-runtime-1.1.1.aar (androidx.startup:startup-runtime:1.1.1) with AarTransform
+Transforming tracing-1.0.0.aar (androidx.tracing:tracing:1.0.0) with ExtractAarTransform
+Transforming tracing-1.0.0.aar (androidx.tracing:tracing:1.0.0) with AarTransform
+Transforming transport-backend-cct-2.3.3.aar (com.google.android.datatransport:transport-backend-cct:2.3.3) with ExtractAarTransform
+Transforming transport-backend-cct-2.3.3.aar (com.google.android.datatransport:transport-backend-cct:2.3.3) with AarTransform
+Transforming transport-runtime-2.2.6.aar (com.google.android.datatransport:transport-runtime:2.2.6) with ExtractAarTransform
+Transforming transport-runtime-2.2.6.aar (com.google.android.datatransport:transport-runtime:2.2.6) with AarTransform
+Transforming transport-api-2.2.1.aar (com.google.android.datatransport:transport-api:2.2.1) with ExtractAarTransform
+Transforming transport-api-2.2.1.aar (com.google.android.datatransport:transport-api:2.2.1) with AarTransform
+Transforming firebase-components-16.1.0.aar (com.google.firebase:firebase-components:16.1.0) with ExtractAarTransform
+Transforming firebase-components-16.1.0.aar (com.google.firebase:firebase-components:16.1.0) with AarTransform
+Transforming firebase-encoders-json-17.1.0.aar (com.google.firebase:firebase-encoders-json:17.1.0) with ExtractAarTransform
+Transforming firebase-encoders-json-17.1.0.aar (com.google.firebase:firebase-encoders-json:17.1.0) with AarTransform
+Transforming core-runtime-2.2.0.aar (androidx.arch.core:core-runtime:2.2.0) with ExtractAarTransform
+Transforming core-runtime-2.2.0.aar (androidx.arch.core:core-runtime:2.2.0) with AarTransform
+Transforming documentfile-1.0.0.aar (androidx.documentfile:documentfile:1.0.0) with ExtractAarTransform
+Transforming documentfile-1.0.0.aar (androidx.documentfile:documentfile:1.0.0) with AarTransform
+Transforming localbroadcastmanager-1.0.0.aar (androidx.localbroadcastmanager:localbroadcastmanager:1.0.0) with ExtractAarTransform
+Transforming localbroadcastmanager-1.0.0.aar (androidx.localbroadcastmanager:localbroadcastmanager:1.0.0) with AarTransform
+Transforming print-1.0.0.aar (androidx.print:print:1.0.0) with ExtractAarTransform
+Transforming print-1.0.0.aar (androidx.print:print:1.0.0) with AarTransform
+Transforming sqlite-2.3.0.aar (androidx.sqlite:sqlite:2.3.0) with ExtractAarTransform
+Transforming sqlite-2.3.0.aar (androidx.sqlite:sqlite:2.3.0) with AarTransform
+Transforming image-1.0.0-beta1.aar (com.google.android.odml:image:1.0.0-beta1) with ExtractAarTransform
+Transforming image-1.0.0-beta1.aar (com.google.android.odml:image:1.0.0-beta1) with AarTransform
+Caching disabled for task ':app:mapDebugSourceSetPaths' because:
+  Build cache is disabled
+Skipping task ':app:mapDebugSourceSetPaths' as it is up-to-date.
+Resolve mutations for :app:generateDebugResources (Thread[Execution worker Thread 8,5,main]) started.
+:app:generateDebugResources (Thread[Execution worker Thread 8,5,main]) started.
+
+> Task :app:generateDebugResources UP-TO-DATE
+Skipping task ':app:generateDebugResources' as it has no actions.
+Resolve mutations for :app:mergeDebugResources (Thread[Execution worker Thread 8,5,main]) started.
+:app:mergeDebugResources (Thread[Execution worker Thread 8,5,main]) started.
+
+> Task :app:mergeDebugResources UP-TO-DATE
+Caching disabled for task ':app:mergeDebugResources' because:
+  Build cache is disabled
+Skipping task ':app:mergeDebugResources' as it is up-to-date.
+Resolve mutations for :app:packageDebugResources (Thread[Execution worker Thread 8,5,main]) started.
+:app:packageDebugResources (Thread[Execution worker Thread 8,5,main]) started.
+
+> Task :app:packageDebugResources UP-TO-DATE
+Caching disabled for task ':app:packageDebugResources' because:
+  Build cache is disabled
+Skipping task ':app:packageDebugResources' as it is up-to-date.
+Resolve mutations for :app:parseDebugLocalResources (Thread[Execution worker Thread 8,5,main]) started.
+:app:parseDebugLocalResources (Thread[Execution worker Thread 8,5,main]) started.
+
+> Task :app:parseDebugLocalResources UP-TO-DATE
+Transforming android.jar with PlatformAttrTransform
+Transforming android.jar with PlatformAttrTransform
+Caching disabled for task ':app:parseDebugLocalResources' because:
+  Build cache is disabled
+Skipping task ':app:parseDebugLocalResources' as it is up-to-date.
+Resolve mutations for :app:createDebugCompatibleScreenManifests (Thread[Execution worker Thread 8,5,main]) started.
+:app:createDebugCompatibleScreenManifests (Thread[Execution worker Thread 8,5,main]) started.
+
+> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+Caching disabled for task ':app:createDebugCompatibleScreenManifests' because:
+  Build cache is disabled
+Skipping task ':app:createDebugCompatibleScreenManifests' as it is up-to-date.
+Resolve mutations for :app:extractDeepLinksDebug (Thread[Execution worker Thread 8,5,main]) started.
+:app:extractDeepLinksDebug (Thread[Execution worker Thread 6,5,main]) started.
+
+> Task :app:extractDeepLinksDebug UP-TO-DATE
+Caching disabled for task ':app:extractDeepLinksDebug' because:
+  Build cache is disabled
+Skipping task ':app:extractDeepLinksDebug' as it is up-to-date.
+Resolve mutations for :app:processDebugMainManifest (Thread[Execution worker Thread 6,5,main]) started.
+:app:processDebugMainManifest (Thread[Execution worker Thread 6,5,main]) started.
+
+> Task :app:processDebugMainManifest UP-TO-DATE
+Transforming material-1.12.0.aar (com.google.android.material:material:1.12.0) with ExtractAarTransform
+Transforming material-1.12.0.aar (com.google.android.material:material:1.12.0) with AarTransform
+Transforming constraintlayout-2.1.4.aar (androidx.constraintlayout:constraintlayout:2.1.4) with ExtractAarTransform
+Transforming constraintlayout-2.1.4.aar (androidx.constraintlayout:constraintlayout:2.1.4) with AarTransform
+Transforming camera-video-1.3.4.aar (androidx.camera:camera-video:1.3.4) with ExtractAarTransform
+Transforming camera-video-1.3.4.aar (androidx.camera:camera-video:1.3.4) with AarTransform
+Transforming camera-lifecycle-1.3.4.aar (androidx.camera:camera-lifecycle:1.3.4) with ExtractAarTransform
+Transforming camera-lifecycle-1.3.4.aar (androidx.camera:camera-lifecycle:1.3.4) with AarTransform
+Transforming camera-camera2-1.3.4.aar (androidx.camera:camera-camera2:1.3.4) with ExtractAarTransform
+Transforming camera-camera2-1.3.4.aar (androidx.camera:camera-camera2:1.3.4) with AarTransform
+Transforming camera-core-1.3.4.aar (androidx.camera:camera-core:1.3.4) with ExtractAarTransform
+Transforming camera-core-1.3.4.aar (androidx.camera:camera-core:1.3.4) with AarTransform
+Transforming camera-view-1.3.4.aar (androidx.camera:camera-view:1.3.4) with ExtractAarTransform
+Transforming camera-view-1.3.4.aar (androidx.camera:camera-view:1.3.4) with AarTransform
+Transforming appcompat-resources-1.7.0.aar (androidx.appcompat:appcompat-resources:1.7.0) with ExtractAarTransform
+Transforming appcompat-resources-1.7.0.aar (androidx.appcompat:appcompat-resources:1.7.0) with AarTransform
+Transforming appcompat-1.7.0.aar (androidx.appcompat:appcompat:1.7.0) with ExtractAarTransform
+Transforming appcompat-1.7.0.aar (androidx.appcompat:appcompat:1.7.0) with AarTransform
+Transforming viewpager2-1.0.0.aar (androidx.viewpager2:viewpager2:1.0.0) with ExtractAarTransform
+Transforming viewpager2-1.0.0.aar (androidx.viewpager2:viewpager2:1.0.0) with AarTransform
+Transforming barcode-scanning-17.2.0.aar (com.google.mlkit:barcode-scanning:17.2.0) with ExtractAarTransform
+Transforming barcode-scanning-17.2.0.aar (com.google.mlkit:barcode-scanning:17.2.0) with AarTransform
+Transforming text-recognition-16.0.0.aar (com.google.mlkit:text-recognition:16.0.0) with ExtractAarTransform
+Transforming text-recognition-16.0.0.aar (com.google.mlkit:text-recognition:16.0.0) with AarTransform
+Transforming play-services-mlkit-barcode-scanning-18.3.0.aar (com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.0) with ExtractAarTransform
+Transforming play-services-mlkit-barcode-scanning-18.3.0.aar (com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.0) with AarTransform
+Transforming barcode-scanning-common-17.0.0.aar (com.google.mlkit:barcode-scanning-common:17.0.0) with ExtractAarTransform
+Transforming barcode-scanning-common-17.0.0.aar (com.google.mlkit:barcode-scanning-common:17.0.0) with AarTransform
+Transforming text-recognition-bundled-common-16.0.0.aar (com.google.mlkit:text-recognition-bundled-common:16.0.0) with ExtractAarTransform
+Transforming text-recognition-bundled-common-16.0.0.aar (com.google.mlkit:text-recognition-bundled-common:16.0.0) with AarTransform
+Transforming play-services-mlkit-text-recognition-19.0.0.aar (com.google.android.gms:play-services-mlkit-text-recognition:19.0.0) with ExtractAarTransform
+Transforming play-services-mlkit-text-recognition-19.0.0.aar (com.google.android.gms:play-services-mlkit-text-recognition:19.0.0) with AarTransform
+Transforming play-services-mlkit-text-recognition-common-19.0.0.aar (com.google.android.gms:play-services-mlkit-text-recognition-common:19.0.0) with ExtractAarTransform
+Transforming play-services-mlkit-text-recognition-common-19.0.0.aar (com.google.android.gms:play-services-mlkit-text-recognition-common:19.0.0) with AarTransform
+Transforming vision-common-17.3.0.aar (com.google.mlkit:vision-common:17.3.0) with ExtractAarTransform
+Transforming vision-common-17.3.0.aar (com.google.mlkit:vision-common:17.3.0) with AarTransform
+Transforming common-18.9.0.aar (com.google.mlkit:common:18.9.0) with ExtractAarTransform
+Transforming common-18.9.0.aar (com.google.mlkit:common:18.9.0) with AarTransform
+Transforming play-services-base-18.1.0.aar (com.google.android.gms:play-services-base:18.1.0) with ExtractAarTransform
+Transforming play-services-base-18.1.0.aar (com.google.android.gms:play-services-base:18.1.0) with AarTransform
+Transforming vision-interfaces-16.2.0.aar (com.google.mlkit:vision-interfaces:16.2.0) with ExtractAarTransform
+Transforming vision-interfaces-16.2.0.aar (com.google.mlkit:vision-interfaces:16.2.0) with AarTransform
+Transforming play-services-tasks-18.0.2.aar (com.google.android.gms:play-services-tasks:18.0.2) with ExtractAarTransform
+Transforming play-services-tasks-18.0.2.aar (com.google.android.gms:play-services-tasks:18.0.2) with AarTransform
+Transforming play-services-basement-18.1.0.aar (com.google.android.gms:play-services-basement:18.1.0) with ExtractAarTransform
+Transforming play-services-basement-18.1.0.aar (com.google.android.gms:play-services-basement:18.1.0) with AarTransform
+Transforming fragment-1.5.4.aar (androidx.fragment:fragment:1.5.4) with ExtractAarTransform
+Transforming fragment-1.5.4.aar (androidx.fragment:fragment:1.5.4) with AarTransform
+Transforming fragment-1.5.4.aar (androidx.fragment:fragment:1.5.4) with ExtractAarTransform
+Transforming fragment-1.5.4.aar (androidx.fragment:fragment:1.5.4) with AarTransform
+Transforming activity-1.8.0.aar (androidx.activity:activity:1.8.0) with ExtractAarTransform
+Transforming activity-1.8.0.aar (androidx.activity:activity:1.8.0) with AarTransform
+Transforming savedstate-1.2.1.aar (androidx.savedstate:savedstate:1.2.1) with ExtractAarTransform
+Transforming savedstate-1.2.1.aar (androidx.savedstate:savedstate:1.2.1) with AarTransform
+Transforming work-runtime-ktx-2.9.0.aar (androidx.work:work-runtime-ktx:2.9.0) with ExtractAarTransform
+Transforming work-runtime-ktx-2.9.0.aar (androidx.work:work-runtime-ktx:2.9.0) with AarTransform
+Transforming work-runtime-2.9.0.aar (androidx.work:work-runtime:2.9.0) with ExtractAarTransform
+Transforming work-runtime-2.9.0.aar (androidx.work:work-runtime:2.9.0) with AarTransform
+Transforming transition-1.5.0.aar (androidx.transition:transition:1.5.0) with ExtractAarTransform
+Transforming transition-1.5.0.aar (androidx.transition:transition:1.5.0) with AarTransform
+Transforming dynamicanimation-1.0.0.aar (androidx.dynamicanimation:dynamicanimation:1.0.0) with ExtractAarTransform
+Transforming dynamicanimation-1.0.0.aar (androidx.dynamicanimation:dynamicanimation:1.0.0) with AarTransform
+Transforming legacy-support-core-utils-1.0.0.aar (androidx.legacy:legacy-support-core-utils:1.0.0) with ExtractAarTransform
+Transforming legacy-support-core-utils-1.0.0.aar (androidx.legacy:legacy-support-core-utils:1.0.0) with AarTransform
+Transforming loader-1.0.0.aar (androidx.loader:loader:1.0.0) with ExtractAarTransform
+Transforming loader-1.0.0.aar (androidx.loader:loader:1.0.0) with AarTransform
+Transforming loader-1.0.0.aar (androidx.loader:loader:1.0.0) with ExtractAarTransform
+Transforming loader-1.0.0.aar (androidx.loader:loader:1.0.0) with AarTransform
+Transforming emoji2-views-helper-1.3.0.aar (androidx.emoji2:emoji2-views-helper:1.3.0) with ExtractAarTransform
+Transforming emoji2-views-helper-1.3.0.aar (androidx.emoji2:emoji2-views-helper:1.3.0) with AarTransform
+Transforming emoji2-1.3.0.aar (androidx.emoji2:emoji2:1.3.0) with ExtractAarTransform
+Transforming emoji2-1.3.0.aar (androidx.emoji2:emoji2:1.3.0) with AarTransform
+Transforming lifecycle-service-2.6.2.aar (androidx.lifecycle:lifecycle-service:2.6.2) with ExtractAarTransform
+Transforming lifecycle-service-2.6.2.aar (androidx.lifecycle:lifecycle-service:2.6.2) with AarTransform
+Transforming lifecycle-viewmodel-2.6.2.aar (androidx.lifecycle:lifecycle-viewmodel:2.6.2) with ExtractAarTransform
+Transforming lifecycle-viewmodel-2.6.2.aar (androidx.lifecycle:lifecycle-viewmodel:2.6.2) with AarTransform
+Transforming lifecycle-viewmodel-2.6.2.aar (androidx.lifecycle:lifecycle-viewmodel:2.6.2) with ExtractAarTransform
+Transforming lifecycle-viewmodel-2.6.2.aar (androidx.lifecycle:lifecycle-viewmodel:2.6.2) with AarTransform
+Transforming lifecycle-process-2.6.2.aar (androidx.lifecycle:lifecycle-process:2.6.2) with ExtractAarTransform
+Transforming lifecycle-process-2.6.2.aar (androidx.lifecycle:lifecycle-process:2.6.2) with AarTransform
+Transforming lifecycle-livedata-core-2.6.2.aar (androidx.lifecycle:lifecycle-livedata-core:2.6.2) with ExtractAarTransform
+Transforming lifecycle-livedata-core-2.6.2.aar (androidx.lifecycle:lifecycle-livedata-core:2.6.2) with AarTransform
+Transforming lifecycle-livedata-2.6.2.aar (androidx.lifecycle:lifecycle-livedata:2.6.2) with ExtractAarTransform
+Transforming lifecycle-livedata-2.6.2.aar (androidx.lifecycle:lifecycle-livedata:2.6.2) with AarTransform
+Transforming lifecycle-livedata-2.6.2.aar (androidx.lifecycle:lifecycle-livedata:2.6.2) with ExtractAarTransform
+Transforming lifecycle-livedata-2.6.2.aar (androidx.lifecycle:lifecycle-livedata:2.6.2) with AarTransform
+Transforming lifecycle-runtime-2.6.2.aar (androidx.lifecycle:lifecycle-runtime:2.6.2) with ExtractAarTransform
+Transforming lifecycle-runtime-2.6.2.aar (androidx.lifecycle:lifecycle-runtime:2.6.2) with AarTransform
+Transforming lifecycle-viewmodel-savedstate-2.6.2.aar (androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2) with ExtractAarTransform
+Transforming lifecycle-viewmodel-savedstate-2.6.2.aar (androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2) with AarTransform
+Transforming core-ktx-1.13.0.aar (androidx.core:core-ktx:1.13.0) with ExtractAarTransform
+Transforming core-ktx-1.13.0.aar (androidx.core:core-ktx:1.13.0) with AarTransform
+Transforming drawerlayout-1.1.1.aar (androidx.drawerlayout:drawerlayout:1.1.1) with ExtractAarTransform
+Transforming drawerlayout-1.1.1.aar (androidx.drawerlayout:drawerlayout:1.1.1) with AarTransform
+Transforming coordinatorlayout-1.1.0.aar (androidx.coordinatorlayout:coordinatorlayout:1.1.0) with ExtractAarTransform
+Transforming coordinatorlayout-1.1.0.aar (androidx.coordinatorlayout:coordinatorlayout:1.1.0) with AarTransform
+Transforming vectordrawable-animated-1.1.0.aar (androidx.vectordrawable:vectordrawable-animated:1.1.0) with ExtractAarTransform
+Transforming vectordrawable-animated-1.1.0.aar (androidx.vectordrawable:vectordrawable-animated:1.1.0) with AarTransform
+Transforming vectordrawable-1.1.0.aar (androidx.vectordrawable:vectordrawable:1.1.0) with ExtractAarTransform
+Transforming vectordrawable-1.1.0.aar (androidx.vectordrawable:vectordrawable:1.1.0) with AarTransform
+Transforming vectordrawable-1.1.0.aar (androidx.vectordrawable:vectordrawable:1.1.0) with ExtractAarTransform
+Transforming vectordrawable-1.1.0.aar (androidx.vectordrawable:vectordrawable:1.1.0) with AarTransform
+Transforming viewpager-1.0.0.aar (androidx.viewpager:viewpager:1.0.0) with ExtractAarTransform
+Transforming viewpager-1.0.0.aar (androidx.viewpager:viewpager:1.0.0) with AarTransform
+Transforming recyclerview-1.1.0.aar (androidx.recyclerview:recyclerview:1.1.0) with ExtractAarTransform
+Transforming recyclerview-1.1.0.aar (androidx.recyclerview:recyclerview:1.1.0) with AarTransform
+Transforming recyclerview-1.1.0.aar (androidx.recyclerview:recyclerview:1.1.0) with ExtractAarTransform
+Transforming recyclerview-1.1.0.aar (androidx.recyclerview:recyclerview:1.1.0) with AarTransform
+Transforming customview-1.1.0.aar (androidx.customview:customview:1.1.0) with ExtractAarTransform
+Transforming customview-1.1.0.aar (androidx.customview:customview:1.1.0) with AarTransform
+Transforming core-1.13.0.aar (androidx.core:core:1.13.0) with ExtractAarTransform
+Transforming core-1.13.0.aar (androidx.core:core:1.13.0) with AarTransform
+Transforming core-1.13.0.aar (androidx.core:core:1.13.0) with ExtractAarTransform
+Transforming core-1.13.0.aar (androidx.core:core:1.13.0) with AarTransform
+Transforming room-ktx-2.5.0.aar (androidx.room:room-ktx:2.5.0) with ExtractAarTransform
+Transforming room-ktx-2.5.0.aar (androidx.room:room-ktx:2.5.0) with AarTransform
+Transforming room-runtime-2.5.0.aar (androidx.room:room-runtime:2.5.0) with ExtractAarTransform
+Transforming room-runtime-2.5.0.aar (androidx.room:room-runtime:2.5.0) with AarTransform
+Transforming annotation-experimental-1.4.0.aar (androidx.annotation:annotation-experimental:1.4.0) with ExtractAarTransform
+Transforming annotation-experimental-1.4.0.aar (androidx.annotation:annotation-experimental:1.4.0) with AarTransform
+Transforming sqlite-framework-2.3.0.aar (androidx.sqlite:sqlite-framework:2.3.0) with ExtractAarTransform
+Transforming sqlite-framework-2.3.0.aar (androidx.sqlite:sqlite-framework:2.3.0) with AarTransform
+Transforming exifinterface-1.3.7.aar (androidx.exifinterface:exifinterface:1.3.7) with ExtractAarTransform
+Transforming exifinterface-1.3.7.aar (androidx.exifinterface:exifinterface:1.3.7) with AarTransform
+Transforming exifinterface-1.3.7.aar (androidx.exifinterface:exifinterface:1.3.7) with ExtractAarTransform
+Transforming exifinterface-1.3.7.aar (androidx.exifinterface:exifinterface:1.3.7) with AarTransform
+Transforming cursoradapter-1.0.0.aar (androidx.cursoradapter:cursoradapter:1.0.0) with ExtractAarTransform
+Transforming cursoradapter-1.0.0.aar (androidx.cursoradapter:cursoradapter:1.0.0) with AarTransform
+Transforming profileinstaller-1.3.1.aar (androidx.profileinstaller:profileinstaller:1.3.1) with ExtractAarTransform
+Transforming profileinstaller-1.3.1.aar (androidx.profileinstaller:profileinstaller:1.3.1) with AarTransform
+Transforming cardview-1.0.0.aar (androidx.cardview:cardview:1.0.0) with ExtractAarTransform
+Transforming cardview-1.0.0.aar (androidx.cardview:cardview:1.0.0) with AarTransform
+Transforming interpolator-1.0.0.aar (androidx.interpolator:interpolator:1.0.0) with ExtractAarTransform
+Transforming interpolator-1.0.0.aar (androidx.interpolator:interpolator:1.0.0) with AarTransform
+Transforming interpolator-1.0.0.aar (androidx.interpolator:interpolator:1.0.0) with ExtractAarTransform
+Transforming interpolator-1.0.0.aar (androidx.interpolator:interpolator:1.0.0) with AarTransform
+Transforming versionedparcelable-1.1.1.aar (androidx.versionedparcelable:versionedparcelable:1.1.1) with ExtractAarTransform
+Transforming versionedparcelable-1.1.1.aar (androidx.versionedparcelable:versionedparcelable:1.1.1) with AarTransform
+Transforming startup-runtime-1.1.1.aar (androidx.startup:startup-runtime:1.1.1) with ExtractAarTransform
+Transforming startup-runtime-1.1.1.aar (androidx.startup:startup-runtime:1.1.1) with AarTransform
+Transforming tracing-1.0.0.aar (androidx.tracing:tracing:1.0.0) with ExtractAarTransform
+Transforming tracing-1.0.0.aar (androidx.tracing:tracing:1.0.0) with AarTransform
+Transforming transport-backend-cct-2.3.3.aar (com.google.android.datatransport:transport-backend-cct:2.3.3) with ExtractAarTransform
+Transforming transport-backend-cct-2.3.3.aar (com.google.android.datatransport:transport-backend-cct:2.3.3) with AarTransform
+Transforming transport-runtime-2.2.6.aar (com.google.android.datatransport:transport-runtime:2.2.6) with ExtractAarTransform
+Transforming transport-runtime-2.2.6.aar (com.google.android.datatransport:transport-runtime:2.2.6) with AarTransform
+Transforming transport-api-2.2.1.aar (com.google.android.datatransport:transport-api:2.2.1) with ExtractAarTransform
+Transforming transport-api-2.2.1.aar (com.google.android.datatransport:transport-api:2.2.1) with AarTransform
+Transforming firebase-components-16.1.0.aar (com.google.firebase:firebase-components:16.1.0) with ExtractAarTransform
+Transforming firebase-components-16.1.0.aar (com.google.firebase:firebase-components:16.1.0) with AarTransform
+Transforming firebase-encoders-json-17.1.0.aar (com.google.firebase:firebase-encoders-json:17.1.0) with ExtractAarTransform
+Transforming firebase-encoders-json-17.1.0.aar (com.google.firebase:firebase-encoders-json:17.1.0) with AarTransform
+Transforming core-runtime-2.2.0.aar (androidx.arch.core:core-runtime:2.2.0) with ExtractAarTransform
+Transforming core-runtime-2.2.0.aar (androidx.arch.core:core-runtime:2.2.0) with AarTransform
+Transforming documentfile-1.0.0.aar (androidx.documentfile:documentfile:1.0.0) with ExtractAarTransform
+Transforming documentfile-1.0.0.aar (androidx.documentfile:documentfile:1.0.0) with AarTransform
+Transforming localbroadcastmanager-1.0.0.aar (androidx.localbroadcastmanager:localbroadcastmanager:1.0.0) with ExtractAarTransform
+Transforming localbroadcastmanager-1.0.0.aar (androidx.localbroadcastmanager:localbroadcastmanager:1.0.0) with AarTransform
+Transforming print-1.0.0.aar (androidx.print:print:1.0.0) with ExtractAarTransform
+Transforming print-1.0.0.aar (androidx.print:print:1.0.0) with AarTransform
+Transforming sqlite-2.3.0.aar (androidx.sqlite:sqlite:2.3.0) with ExtractAarTransform
+Transforming sqlite-2.3.0.aar (androidx.sqlite:sqlite:2.3.0) with AarTransform
+Transforming image-1.0.0-beta1.aar (com.google.android.odml:image:1.0.0-beta1) with ExtractAarTransform
+Transforming image-1.0.0-beta1.aar (com.google.android.odml:image:1.0.0-beta1) with AarTransform
+Transforming material-1.12.0.aar (com.google.android.material:material:1.12.0) with ExtractAarTransform
+Transforming material-1.12.0.aar (com.google.android.material:material:1.12.0) with AarTransform
+Transforming constraintlayout-2.1.4.aar (androidx.constraintlayout:constraintlayout:2.1.4) with ExtractAarTransform
+Transforming constraintlayout-2.1.4.aar (androidx.constraintlayout:constraintlayout:2.1.4) with AarTransform
+Transforming camera-video-1.3.4.aar (androidx.camera:camera-video:1.3.4) with ExtractAarTransform
+Transforming camera-video-1.3.4.aar (androidx.camera:camera-video:1.3.4) with AarTransform
+Transforming camera-lifecycle-1.3.4.aar (androidx.camera:camera-lifecycle:1.3.4) with ExtractAarTransform
+Transforming camera-lifecycle-1.3.4.aar (androidx.camera:camera-lifecycle:1.3.4) with AarTransform
+Transforming camera-camera2-1.3.4.aar (androidx.camera:camera-camera2:1.3.4) with ExtractAarTransform
+Transforming camera-camera2-1.3.4.aar (androidx.camera:camera-camera2:1.3.4) with AarTransform
+Transforming camera-core-1.3.4.aar (androidx.camera:camera-core:1.3.4) with ExtractAarTransform
+Transforming camera-core-1.3.4.aar (androidx.camera:camera-core:1.3.4) with AarTransform
+Transforming camera-view-1.3.4.aar (androidx.camera:camera-view:1.3.4) with ExtractAarTransform
+Transforming camera-view-1.3.4.aar (androidx.camera:camera-view:1.3.4) with AarTransform
+Transforming appcompat-resources-1.7.0.aar (androidx.appcompat:appcompat-resources:1.7.0) with ExtractAarTransform
+Transforming appcompat-resources-1.7.0.aar (androidx.appcompat:appcompat-resources:1.7.0) with AarTransform
+Transforming appcompat-1.7.0.aar (androidx.appcompat:appcompat:1.7.0) with ExtractAarTransform
+Transforming appcompat-1.7.0.aar (androidx.appcompat:appcompat:1.7.0) with AarTransform
+Transforming viewpager2-1.0.0.aar (androidx.viewpager2:viewpager2:1.0.0) with ExtractAarTransform
+Transforming viewpager2-1.0.0.aar (androidx.viewpager2:viewpager2:1.0.0) with AarTransform
+Transforming barcode-scanning-17.2.0.aar (com.google.mlkit:barcode-scanning:17.2.0) with ExtractAarTransform
+Transforming barcode-scanning-17.2.0.aar (com.google.mlkit:barcode-scanning:17.2.0) with AarTransform
+Transforming text-recognition-16.0.0.aar (com.google.mlkit:text-recognition:16.0.0) with ExtractAarTransform
+Transforming text-recognition-16.0.0.aar (com.google.mlkit:text-recognition:16.0.0) with AarTransform
+Transforming play-services-mlkit-barcode-scanning-18.3.0.aar (com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.0) with ExtractAarTransform
+Transforming play-services-mlkit-barcode-scanning-18.3.0.aar (com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.0) with AarTransform
+Transforming barcode-scanning-common-17.0.0.aar (com.google.mlkit:barcode-scanning-common:17.0.0) with ExtractAarTransform
+Transforming barcode-scanning-common-17.0.0.aar (com.google.mlkit:barcode-scanning-common:17.0.0) with AarTransform
+Transforming text-recognition-bundled-common-16.0.0.aar (com.google.mlkit:text-recognition-bundled-common:16.0.0) with ExtractAarTransform
+Transforming text-recognition-bundled-common-16.0.0.aar (com.google.mlkit:text-recognition-bundled-common:16.0.0) with AarTransform
+Transforming play-services-mlkit-text-recognition-19.0.0.aar (com.google.android.gms:play-services-mlkit-text-recognition:19.0.0) with ExtractAarTransform
+Transforming play-services-mlkit-text-recognition-19.0.0.aar (com.google.android.gms:play-services-mlkit-text-recognition:19.0.0) with AarTransform
+Transforming play-services-mlkit-text-recognition-common-19.0.0.aar (com.google.android.gms:play-services-mlkit-text-recognition-common:19.0.0) with ExtractAarTransform
+Transforming play-services-mlkit-text-recognition-common-19.0.0.aar (com.google.android.gms:play-services-mlkit-text-recognition-common:19.0.0) with AarTransform
+Transforming vision-common-17.3.0.aar (com.google.mlkit:vision-common:17.3.0) with ExtractAarTransform
+Transforming vision-common-17.3.0.aar (com.google.mlkit:vision-common:17.3.0) with AarTransform
+Transforming common-18.9.0.aar (com.google.mlkit:common:18.9.0) with ExtractAarTransform
+Transforming common-18.9.0.aar (com.google.mlkit:common:18.9.0) with AarTransform
+Transforming play-services-base-18.1.0.aar (com.google.android.gms:play-services-base:18.1.0) with ExtractAarTransform
+Transforming play-services-base-18.1.0.aar (com.google.android.gms:play-services-base:18.1.0) with AarTransform
+Transforming vision-interfaces-16.2.0.aar (com.google.mlkit:vision-interfaces:16.2.0) with ExtractAarTransform
+Transforming vision-interfaces-16.2.0.aar (com.google.mlkit:vision-interfaces:16.2.0) with AarTransform
+Transforming play-services-tasks-18.0.2.aar (com.google.android.gms:play-services-tasks:18.0.2) with ExtractAarTransform
+Transforming play-services-tasks-18.0.2.aar (com.google.android.gms:play-services-tasks:18.0.2) with AarTransform
+Transforming play-services-basement-18.1.0.aar (com.google.android.gms:play-services-basement:18.1.0) with ExtractAarTransform
+Transforming play-services-basement-18.1.0.aar (com.google.android.gms:play-services-basement:18.1.0) with AarTransform
+Transforming fragment-1.5.4.aar (androidx.fragment:fragment:1.5.4) with ExtractAarTransform
+Transforming fragment-1.5.4.aar (androidx.fragment:fragment:1.5.4) with AarTransform
+Transforming fragment-1.5.4.aar (androidx.fragment:fragment:1.5.4) with ExtractAarTransform
+Transforming fragment-1.5.4.aar (androidx.fragment:fragment:1.5.4) with AarTransform
+Transforming activity-1.8.0.aar (androidx.activity:activity:1.8.0) with ExtractAarTransform
+Transforming activity-1.8.0.aar (androidx.activity:activity:1.8.0) with AarTransform
+Transforming savedstate-1.2.1.aar (androidx.savedstate:savedstate:1.2.1) with ExtractAarTransform
+Transforming savedstate-1.2.1.aar (androidx.savedstate:savedstate:1.2.1) with AarTransform
+Transforming work-runtime-ktx-2.9.0.aar (androidx.work:work-runtime-ktx:2.9.0) with ExtractAarTransform
+Transforming work-runtime-ktx-2.9.0.aar (androidx.work:work-runtime-ktx:2.9.0) with AarTransform
+Transforming work-runtime-2.9.0.aar (androidx.work:work-runtime:2.9.0) with ExtractAarTransform
+Transforming work-runtime-2.9.0.aar (androidx.work:work-runtime:2.9.0) with AarTransform
+Transforming transition-1.5.0.aar (androidx.transition:transition:1.5.0) with ExtractAarTransform
+Transforming transition-1.5.0.aar (androidx.transition:transition:1.5.0) with AarTransform
+Transforming dynamicanimation-1.0.0.aar (androidx.dynamicanimation:dynamicanimation:1.0.0) with ExtractAarTransform
+Transforming dynamicanimation-1.0.0.aar (androidx.dynamicanimation:dynamicanimation:1.0.0) with AarTransform
+Transforming legacy-support-core-utils-1.0.0.aar (androidx.legacy:legacy-support-core-utils:1.0.0) with ExtractAarTransform
+Transforming legacy-support-core-utils-1.0.0.aar (androidx.legacy:legacy-support-core-utils:1.0.0) with AarTransform
+Transforming loader-1.0.0.aar (androidx.loader:loader:1.0.0) with ExtractAarTransform
+Transforming loader-1.0.0.aar (androidx.loader:loader:1.0.0) with AarTransform
+Transforming loader-1.0.0.aar (androidx.loader:loader:1.0.0) with ExtractAarTransform
+Transforming loader-1.0.0.aar (androidx.loader:loader:1.0.0) with AarTransform
+Transforming emoji2-views-helper-1.3.0.aar (androidx.emoji2:emoji2-views-helper:1.3.0) with ExtractAarTransform
+Transforming emoji2-views-helper-1.3.0.aar (androidx.emoji2:emoji2-views-helper:1.3.0) with AarTransform
+Transforming emoji2-1.3.0.aar (androidx.emoji2:emoji2:1.3.0) with ExtractAarTransform
+Transforming emoji2-1.3.0.aar (androidx.emoji2:emoji2:1.3.0) with AarTransform
+Transforming lifecycle-service-2.6.2.aar (androidx.lifecycle:lifecycle-service:2.6.2) with ExtractAarTransform
+Transforming lifecycle-service-2.6.2.aar (androidx.lifecycle:lifecycle-service:2.6.2) with AarTransform
+Transforming lifecycle-viewmodel-2.6.2.aar (androidx.lifecycle:lifecycle-viewmodel:2.6.2) with ExtractAarTransform
+Transforming lifecycle-viewmodel-2.6.2.aar (androidx.lifecycle:lifecycle-viewmodel:2.6.2) with AarTransform
+Transforming lifecycle-viewmodel-2.6.2.aar (androidx.lifecycle:lifecycle-viewmodel:2.6.2) with ExtractAarTransform
+Transforming lifecycle-viewmodel-2.6.2.aar (androidx.lifecycle:lifecycle-viewmodel:2.6.2) with AarTransform
+Transforming lifecycle-process-2.6.2.aar (androidx.lifecycle:lifecycle-process:2.6.2) with ExtractAarTransform
+Transforming lifecycle-process-2.6.2.aar (androidx.lifecycle:lifecycle-process:2.6.2) with AarTransform
+Transforming lifecycle-livedata-core-2.6.2.aar (androidx.lifecycle:lifecycle-livedata-core:2.6.2) with ExtractAarTransform
+Transforming lifecycle-livedata-core-2.6.2.aar (androidx.lifecycle:lifecycle-livedata-core:2.6.2) with AarTransform
+Transforming lifecycle-livedata-2.6.2.aar (androidx.lifecycle:lifecycle-livedata:2.6.2) with ExtractAarTransform
+Transforming lifecycle-livedata-2.6.2.aar (androidx.lifecycle:lifecycle-livedata:2.6.2) with AarTransform
+Transforming lifecycle-livedata-2.6.2.aar (androidx.lifecycle:lifecycle-livedata:2.6.2) with ExtractAarTransform
+Transforming lifecycle-livedata-2.6.2.aar (androidx.lifecycle:lifecycle-livedata:2.6.2) with AarTransform
+Transforming lifecycle-runtime-2.6.2.aar (androidx.lifecycle:lifecycle-runtime:2.6.2) with ExtractAarTransform
+Transforming lifecycle-runtime-2.6.2.aar (androidx.lifecycle:lifecycle-runtime:2.6.2) with AarTransform
+Transforming lifecycle-viewmodel-savedstate-2.6.2.aar (androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2) with ExtractAarTransform
+Transforming lifecycle-viewmodel-savedstate-2.6.2.aar (androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2) with AarTransform
+Transforming core-ktx-1.13.0.aar (androidx.core:core-ktx:1.13.0) with ExtractAarTransform
+Transforming core-ktx-1.13.0.aar (androidx.core:core-ktx:1.13.0) with AarTransform
+Transforming drawerlayout-1.1.1.aar (androidx.drawerlayout:drawerlayout:1.1.1) with ExtractAarTransform
+Transforming drawerlayout-1.1.1.aar (androidx.drawerlayout:drawerlayout:1.1.1) with AarTransform
+Transforming coordinatorlayout-1.1.0.aar (androidx.coordinatorlayout:coordinatorlayout:1.1.0) with ExtractAarTransform
+Transforming coordinatorlayout-1.1.0.aar (androidx.coordinatorlayout:coordinatorlayout:1.1.0) with AarTransform
+Transforming vectordrawable-animated-1.1.0.aar (androidx.vectordrawable:vectordrawable-animated:1.1.0) with ExtractAarTransform
+Transforming vectordrawable-animated-1.1.0.aar (androidx.vectordrawable:vectordrawable-animated:1.1.0) with AarTransform
+Transforming vectordrawable-1.1.0.aar (androidx.vectordrawable:vectordrawable:1.1.0) with ExtractAarTransform
+Transforming vectordrawable-1.1.0.aar (androidx.vectordrawable:vectordrawable:1.1.0) with AarTransform
+Transforming vectordrawable-1.1.0.aar (androidx.vectordrawable:vectordrawable:1.1.0) with ExtractAarTransform
+Transforming vectordrawable-1.1.0.aar (androidx.vectordrawable:vectordrawable:1.1.0) with AarTransform
+Transforming viewpager-1.0.0.aar (androidx.viewpager:viewpager:1.0.0) with ExtractAarTransform
+Transforming viewpager-1.0.0.aar (androidx.viewpager:viewpager:1.0.0) with AarTransform
+Transforming recyclerview-1.1.0.aar (androidx.recyclerview:recyclerview:1.1.0) with ExtractAarTransform
+Transforming recyclerview-1.1.0.aar (androidx.recyclerview:recyclerview:1.1.0) with AarTransform
+Transforming recyclerview-1.1.0.aar (androidx.recyclerview:recyclerview:1.1.0) with ExtractAarTransform
+Transforming recyclerview-1.1.0.aar (androidx.recyclerview:recyclerview:1.1.0) with AarTransform
+Transforming customview-1.1.0.aar (androidx.customview:customview:1.1.0) with ExtractAarTransform
+Transforming customview-1.1.0.aar (androidx.customview:customview:1.1.0) with AarTransform
+Transforming core-1.13.0.aar (androidx.core:core:1.13.0) with ExtractAarTransform
+Transforming core-1.13.0.aar (androidx.core:core:1.13.0) with AarTransform
+Transforming core-1.13.0.aar (androidx.core:core:1.13.0) with ExtractAarTransform
+Transforming core-1.13.0.aar (androidx.core:core:1.13.0) with AarTransform
+Transforming room-ktx-2.5.0.aar (androidx.room:room-ktx:2.5.0) with ExtractAarTransform
+Transforming room-ktx-2.5.0.aar (androidx.room:room-ktx:2.5.0) with AarTransform
+Transforming room-runtime-2.5.0.aar (androidx.room:room-runtime:2.5.0) with ExtractAarTransform
+Transforming room-runtime-2.5.0.aar (androidx.room:room-runtime:2.5.0) with AarTransform
+Transforming annotation-experimental-1.4.0.aar (androidx.annotation:annotation-experimental:1.4.0) with ExtractAarTransform
+Transforming annotation-experimental-1.4.0.aar (androidx.annotation:annotation-experimental:1.4.0) with AarTransform
+Transforming sqlite-framework-2.3.0.aar (androidx.sqlite:sqlite-framework:2.3.0) with ExtractAarTransform
+Transforming sqlite-framework-2.3.0.aar (androidx.sqlite:sqlite-framework:2.3.0) with AarTransform
+Transforming exifinterface-1.3.7.aar (androidx.exifinterface:exifinterface:1.3.7) with ExtractAarTransform
+Transforming exifinterface-1.3.7.aar (androidx.exifinterface:exifinterface:1.3.7) with AarTransform
+Transforming exifinterface-1.3.7.aar (androidx.exifinterface:exifinterface:1.3.7) with ExtractAarTransform
+Transforming exifinterface-1.3.7.aar (androidx.exifinterface:exifinterface:1.3.7) with AarTransform
+Transforming cursoradapter-1.0.0.aar (androidx.cursoradapter:cursoradapter:1.0.0) with ExtractAarTransform
+Transforming cursoradapter-1.0.0.aar (androidx.cursoradapter:cursoradapter:1.0.0) with AarTransform
+Transforming profileinstaller-1.3.1.aar (androidx.profileinstaller:profileinstaller:1.3.1) with ExtractAarTransform
+Transforming profileinstaller-1.3.1.aar (androidx.profileinstaller:profileinstaller:1.3.1) with AarTransform
+Transforming cardview-1.0.0.aar (androidx.cardview:cardview:1.0.0) with ExtractAarTransform
+Transforming cardview-1.0.0.aar (androidx.cardview:cardview:1.0.0) with AarTransform
+Transforming interpolator-1.0.0.aar (androidx.interpolator:interpolator:1.0.0) with ExtractAarTransform
+Transforming interpolator-1.0.0.aar (androidx.interpolator:interpolator:1.0.0) with AarTransform
+Transforming interpolator-1.0.0.aar (androidx.interpolator:interpolator:1.0.0) with ExtractAarTransform
+Transforming interpolator-1.0.0.aar (androidx.interpolator:interpolator:1.0.0) with AarTransform
+Transforming versionedparcelable-1.1.1.aar (androidx.versionedparcelable:versionedparcelable:1.1.1) with ExtractAarTransform
+Transforming versionedparcelable-1.1.1.aar (androidx.versionedparcelable:versionedparcelable:1.1.1) with AarTransform
+Transforming startup-runtime-1.1.1.aar (androidx.startup:startup-runtime:1.1.1) with ExtractAarTransform
+Transforming startup-runtime-1.1.1.aar (androidx.startup:startup-runtime:1.1.1) with AarTransform
+Transforming tracing-1.0.0.aar (androidx.tracing:tracing:1.0.0) with ExtractAarTransform
+Transforming tracing-1.0.0.aar (androidx.tracing:tracing:1.0.0) with AarTransform
+Transforming transport-backend-cct-2.3.3.aar (com.google.android.datatransport:transport-backend-cct:2.3.3) with ExtractAarTransform
+Transforming transport-backend-cct-2.3.3.aar (com.google.android.datatransport:transport-backend-cct:2.3.3) with AarTransform
+Transforming transport-runtime-2.2.6.aar (com.google.android.datatransport:transport-runtime:2.2.6) with ExtractAarTransform
+Transforming transport-runtime-2.2.6.aar (com.google.android.datatransport:transport-runtime:2.2.6) with AarTransform
+Transforming transport-api-2.2.1.aar (com.google.android.datatransport:transport-api:2.2.1) with ExtractAarTransform
+Transforming transport-api-2.2.1.aar (com.google.android.datatransport:transport-api:2.2.1) with AarTransform
+Transforming firebase-components-16.1.0.aar (com.google.firebase:firebase-components:16.1.0) with ExtractAarTransform
+Transforming firebase-components-16.1.0.aar (com.google.firebase:firebase-components:16.1.0) with AarTransform
+Transforming firebase-encoders-json-17.1.0.aar (com.google.firebase:firebase-encoders-json:17.1.0) with ExtractAarTransform
+Transforming firebase-encoders-json-17.1.0.aar (com.google.firebase:firebase-encoders-json:17.1.0) with AarTransform
+Transforming core-runtime-2.2.0.aar (androidx.arch.core:core-runtime:2.2.0) with ExtractAarTransform
+Transforming core-runtime-2.2.0.aar (androidx.arch.core:core-runtime:2.2.0) with AarTransform
+Transforming documentfile-1.0.0.aar (androidx.documentfile:documentfile:1.0.0) with ExtractAarTransform
+Transforming documentfile-1.0.0.aar (androidx.documentfile:documentfile:1.0.0) with AarTransform
+Transforming localbroadcastmanager-1.0.0.aar (androidx.localbroadcastmanager:localbroadcastmanager:1.0.0) with ExtractAarTransform
+Transforming localbroadcastmanager-1.0.0.aar (androidx.localbroadcastmanager:localbroadcastmanager:1.0.0) with AarTransform
+Transforming print-1.0.0.aar (androidx.print:print:1.0.0) with ExtractAarTransform
+Transforming print-1.0.0.aar (androidx.print:print:1.0.0) with AarTransform
+Transforming sqlite-2.3.0.aar (androidx.sqlite:sqlite:2.3.0) with ExtractAarTransform
+Transforming sqlite-2.3.0.aar (androidx.sqlite:sqlite:2.3.0) with AarTransform
+Transforming image-1.0.0-beta1.aar (com.google.android.odml:image:1.0.0-beta1) with ExtractAarTransform
+Transforming image-1.0.0-beta1.aar (com.google.android.odml:image:1.0.0-beta1) with AarTransform
+Caching disabled for task ':app:processDebugMainManifest' because:
+  Build cache is disabled
+Skipping task ':app:processDebugMainManifest' as it is up-to-date.
+Resolve mutations for :app:processDebugManifest (Thread[Execution worker Thread 6,5,main]) started.
+:app:processDebugManifest (Thread[Execution worker Thread 6,5,main]) started.
+
+> Task :app:processDebugManifest UP-TO-DATE
+Caching disabled for task ':app:processDebugManifest' because:
+  Build cache is disabled
+Skipping task ':app:processDebugManifest' as it is up-to-date.
+Resolve mutations for :app:processDebugManifestForPackage (Thread[Execution worker Thread 8,5,main]) started.
+:app:processDebugManifestForPackage (Thread[Execution worker Thread 8,5,main]) started.
+
+> Task :app:processDebugManifestForPackage UP-TO-DATE
+Caching disabled for task ':app:processDebugManifestForPackage' because:
+  Build cache is disabled
+Skipping task ':app:processDebugManifestForPackage' as it is up-to-date.
+Resolve mutations for :app:processDebugResources (Thread[Execution worker Thread 8,5,main]) started.
+:app:processDebugResources (Thread[Execution worker Thread 8,5,main]) started.
+
+> Task :app:processDebugResources FAILED
+Transforming aapt2-8.2.1-10154469-osx.jar (com.android.tools.build:aapt2:8.2.1-10154469) with Aapt2Extractor
+Transforming material-1.12.0.aar (com.google.android.material:material:1.12.0) with ExtractAarTransform
+Transforming material-1.12.0.aar (com.google.android.material:material:1.12.0) with AarResourcesCompilerTransform
+Transforming constraintlayout-2.1.4.aar (androidx.constraintlayout:constraintlayout:2.1.4) with ExtractAarTransform
+Transforming constraintlayout-2.1.4.aar (androidx.constraintlayout:constraintlayout:2.1.4) with AarResourcesCompilerTransform
+Transforming camera-video-1.3.4.aar (androidx.camera:camera-video:1.3.4) with ExtractAarTransform
+Transforming camera-video-1.3.4.aar (androidx.camera:camera-video:1.3.4) with AarResourcesCompilerTransform
+Transforming camera-lifecycle-1.3.4.aar (androidx.camera:camera-lifecycle:1.3.4) with ExtractAarTransform
+Transforming camera-lifecycle-1.3.4.aar (androidx.camera:camera-lifecycle:1.3.4) with AarResourcesCompilerTransform
+Transforming camera-camera2-1.3.4.aar (androidx.camera:camera-camera2:1.3.4) with ExtractAarTransform
+Transforming camera-camera2-1.3.4.aar (androidx.camera:camera-camera2:1.3.4) with AarResourcesCompilerTransform
+Transforming camera-core-1.3.4.aar (androidx.camera:camera-core:1.3.4) with ExtractAarTransform
+Transforming camera-core-1.3.4.aar (androidx.camera:camera-core:1.3.4) with AarResourcesCompilerTransform
+Transforming camera-view-1.3.4.aar (androidx.camera:camera-view:1.3.4) with ExtractAarTransform
+Transforming camera-view-1.3.4.aar (androidx.camera:camera-view:1.3.4) with AarResourcesCompilerTransform
+Transforming appcompat-resources-1.7.0.aar (androidx.appcompat:appcompat-resources:1.7.0) with ExtractAarTransform
+Transforming appcompat-resources-1.7.0.aar (androidx.appcompat:appcompat-resources:1.7.0) with AarResourcesCompilerTransform
+Transforming appcompat-1.7.0.aar (androidx.appcompat:appcompat:1.7.0) with ExtractAarTransform
+Transforming appcompat-1.7.0.aar (androidx.appcompat:appcompat:1.7.0) with AarResourcesCompilerTransform
+Transforming viewpager2-1.0.0.aar (androidx.viewpager2:viewpager2:1.0.0) with ExtractAarTransform
+Transforming viewpager2-1.0.0.aar (androidx.viewpager2:viewpager2:1.0.0) with AarResourcesCompilerTransform
+Transforming barcode-scanning-17.2.0.aar (com.google.mlkit:barcode-scanning:17.2.0) with ExtractAarTransform
+Transforming barcode-scanning-17.2.0.aar (com.google.mlkit:barcode-scanning:17.2.0) with AarResourcesCompilerTransform
+Transforming text-recognition-16.0.0.aar (com.google.mlkit:text-recognition:16.0.0) with ExtractAarTransform
+Transforming text-recognition-16.0.0.aar (com.google.mlkit:text-recognition:16.0.0) with AarResourcesCompilerTransform
+Transforming play-services-mlkit-barcode-scanning-18.3.0.aar (com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.0) with ExtractAarTransform
+Transforming play-services-mlkit-barcode-scanning-18.3.0.aar (com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.0) with AarResourcesCompilerTransform
+Transforming barcode-scanning-common-17.0.0.aar (com.google.mlkit:barcode-scanning-common:17.0.0) with ExtractAarTransform
+Transforming barcode-scanning-common-17.0.0.aar (com.google.mlkit:barcode-scanning-common:17.0.0) with AarResourcesCompilerTransform
+Transforming text-recognition-bundled-common-16.0.0.aar (com.google.mlkit:text-recognition-bundled-common:16.0.0) with ExtractAarTransform
+Transforming text-recognition-bundled-common-16.0.0.aar (com.google.mlkit:text-recognition-bundled-common:16.0.0) with AarResourcesCompilerTransform
+Transforming play-services-mlkit-text-recognition-19.0.0.aar (com.google.android.gms:play-services-mlkit-text-recognition:19.0.0) with ExtractAarTransform
+Transforming play-services-mlkit-text-recognition-19.0.0.aar (com.google.android.gms:play-services-mlkit-text-recognition:19.0.0) with AarResourcesCompilerTransform
+Transforming play-services-mlkit-text-recognition-common-19.0.0.aar (com.google.android.gms:play-services-mlkit-text-recognition-common:19.0.0) with ExtractAarTransform
+Transforming play-services-mlkit-text-recognition-common-19.0.0.aar (com.google.android.gms:play-services-mlkit-text-recognition-common:19.0.0) with AarResourcesCompilerTransform
+Transforming vision-common-17.3.0.aar (com.google.mlkit:vision-common:17.3.0) with ExtractAarTransform
+Transforming vision-common-17.3.0.aar (com.google.mlkit:vision-common:17.3.0) with AarResourcesCompilerTransform
+Transforming common-18.9.0.aar (com.google.mlkit:common:18.9.0) with ExtractAarTransform
+Transforming common-18.9.0.aar (com.google.mlkit:common:18.9.0) with AarResourcesCompilerTransform
+Transforming play-services-base-18.1.0.aar (com.google.android.gms:play-services-base:18.1.0) with ExtractAarTransform
+Transforming play-services-base-18.1.0.aar (com.google.android.gms:play-services-base:18.1.0) with AarResourcesCompilerTransform
+Transforming vision-interfaces-16.2.0.aar (com.google.mlkit:vision-interfaces:16.2.0) with ExtractAarTransform
+Transforming vision-interfaces-16.2.0.aar (com.google.mlkit:vision-interfaces:16.2.0) with AarResourcesCompilerTransform
+Transforming play-services-tasks-18.0.2.aar (com.google.android.gms:play-services-tasks:18.0.2) with ExtractAarTransform
+Transforming play-services-tasks-18.0.2.aar (com.google.android.gms:play-services-tasks:18.0.2) with AarResourcesCompilerTransform
+Transforming play-services-basement-18.1.0.aar (com.google.android.gms:play-services-basement:18.1.0) with ExtractAarTransform
+Transforming play-services-basement-18.1.0.aar (com.google.android.gms:play-services-basement:18.1.0) with AarResourcesCompilerTransform
+Transforming fragment-1.5.4.aar (androidx.fragment:fragment:1.5.4) with ExtractAarTransform
+Transforming fragment-1.5.4.aar (androidx.fragment:fragment:1.5.4) with AarResourcesCompilerTransform
+Transforming fragment-1.5.4.aar (androidx.fragment:fragment:1.5.4) with ExtractAarTransform
+Transforming fragment-1.5.4.aar (androidx.fragment:fragment:1.5.4) with AarResourcesCompilerTransform
+Transforming activity-1.8.0.aar (androidx.activity:activity:1.8.0) with ExtractAarTransform
+Transforming activity-1.8.0.aar (androidx.activity:activity:1.8.0) with AarResourcesCompilerTransform
+Transforming savedstate-1.2.1.aar (androidx.savedstate:savedstate:1.2.1) with ExtractAarTransform
+Transforming savedstate-1.2.1.aar (androidx.savedstate:savedstate:1.2.1) with AarResourcesCompilerTransform
+Transforming work-runtime-ktx-2.9.0.aar (androidx.work:work-runtime-ktx:2.9.0) with ExtractAarTransform
+Transforming work-runtime-ktx-2.9.0.aar (androidx.work:work-runtime-ktx:2.9.0) with AarResourcesCompilerTransform
+Transforming work-runtime-2.9.0.aar (androidx.work:work-runtime:2.9.0) with ExtractAarTransform
+Transforming work-runtime-2.9.0.aar (androidx.work:work-runtime:2.9.0) with AarResourcesCompilerTransform
+Transforming transition-1.5.0.aar (androidx.transition:transition:1.5.0) with ExtractAarTransform
+Transforming transition-1.5.0.aar (androidx.transition:transition:1.5.0) with AarResourcesCompilerTransform
+Transforming dynamicanimation-1.0.0.aar (androidx.dynamicanimation:dynamicanimation:1.0.0) with ExtractAarTransform
+Transforming dynamicanimation-1.0.0.aar (androidx.dynamicanimation:dynamicanimation:1.0.0) with AarResourcesCompilerTransform
+Transforming legacy-support-core-utils-1.0.0.aar (androidx.legacy:legacy-support-core-utils:1.0.0) with ExtractAarTransform
+Transforming legacy-support-core-utils-1.0.0.aar (androidx.legacy:legacy-support-core-utils:1.0.0) with AarResourcesCompilerTransform
+Transforming loader-1.0.0.aar (androidx.loader:loader:1.0.0) with ExtractAarTransform
+Transforming loader-1.0.0.aar (androidx.loader:loader:1.0.0) with AarResourcesCompilerTransform
+Transforming loader-1.0.0.aar (androidx.loader:loader:1.0.0) with ExtractAarTransform
+Transforming loader-1.0.0.aar (androidx.loader:loader:1.0.0) with AarResourcesCompilerTransform
+Transforming emoji2-views-helper-1.3.0.aar (androidx.emoji2:emoji2-views-helper:1.3.0) with ExtractAarTransform
+Transforming emoji2-views-helper-1.3.0.aar (androidx.emoji2:emoji2-views-helper:1.3.0) with AarResourcesCompilerTransform
+Transforming emoji2-1.3.0.aar (androidx.emoji2:emoji2:1.3.0) with ExtractAarTransform
+Transforming emoji2-1.3.0.aar (androidx.emoji2:emoji2:1.3.0) with AarResourcesCompilerTransform
+Transforming lifecycle-service-2.6.2.aar (androidx.lifecycle:lifecycle-service:2.6.2) with ExtractAarTransform
+Transforming lifecycle-service-2.6.2.aar (androidx.lifecycle:lifecycle-service:2.6.2) with AarResourcesCompilerTransform
+Transforming lifecycle-viewmodel-2.6.2.aar (androidx.lifecycle:lifecycle-viewmodel:2.6.2) with ExtractAarTransform
+Transforming lifecycle-viewmodel-2.6.2.aar (androidx.lifecycle:lifecycle-viewmodel:2.6.2) with AarResourcesCompilerTransform
+Transforming lifecycle-viewmodel-2.6.2.aar (androidx.lifecycle:lifecycle-viewmodel:2.6.2) with ExtractAarTransform
+Transforming lifecycle-viewmodel-2.6.2.aar (androidx.lifecycle:lifecycle-viewmodel:2.6.2) with AarResourcesCompilerTransform
+Transforming lifecycle-process-2.6.2.aar (androidx.lifecycle:lifecycle-process:2.6.2) with ExtractAarTransform
+Transforming lifecycle-process-2.6.2.aar (androidx.lifecycle:lifecycle-process:2.6.2) with AarResourcesCompilerTransform
+Transforming lifecycle-livedata-core-2.6.2.aar (androidx.lifecycle:lifecycle-livedata-core:2.6.2) with ExtractAarTransform
+Transforming lifecycle-livedata-core-2.6.2.aar (androidx.lifecycle:lifecycle-livedata-core:2.6.2) with AarResourcesCompilerTransform
+Transforming lifecycle-livedata-2.6.2.aar (androidx.lifecycle:lifecycle-livedata:2.6.2) with ExtractAarTransform
+Transforming lifecycle-livedata-2.6.2.aar (androidx.lifecycle:lifecycle-livedata:2.6.2) with AarResourcesCompilerTransform
+Transforming lifecycle-livedata-2.6.2.aar (androidx.lifecycle:lifecycle-livedata:2.6.2) with ExtractAarTransform
+Transforming lifecycle-livedata-2.6.2.aar (androidx.lifecycle:lifecycle-livedata:2.6.2) with AarResourcesCompilerTransform
+Transforming lifecycle-runtime-2.6.2.aar (androidx.lifecycle:lifecycle-runtime:2.6.2) with ExtractAarTransform
+Transforming lifecycle-runtime-2.6.2.aar (androidx.lifecycle:lifecycle-runtime:2.6.2) with AarResourcesCompilerTransform
+Transforming lifecycle-viewmodel-savedstate-2.6.2.aar (androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2) with ExtractAarTransform
+Transforming lifecycle-viewmodel-savedstate-2.6.2.aar (androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2) with AarResourcesCompilerTransform
+Transforming core-ktx-1.13.0.aar (androidx.core:core-ktx:1.13.0) with ExtractAarTransform
+Transforming core-ktx-1.13.0.aar (androidx.core:core-ktx:1.13.0) with AarResourcesCompilerTransform
+Transforming drawerlayout-1.1.1.aar (androidx.drawerlayout:drawerlayout:1.1.1) with ExtractAarTransform
+Transforming drawerlayout-1.1.1.aar (androidx.drawerlayout:drawerlayout:1.1.1) with AarResourcesCompilerTransform
+Transforming coordinatorlayout-1.1.0.aar (androidx.coordinatorlayout:coordinatorlayout:1.1.0) with ExtractAarTransform
+Transforming coordinatorlayout-1.1.0.aar (androidx.coordinatorlayout:coordinatorlayout:1.1.0) with AarResourcesCompilerTransform
+Transforming vectordrawable-animated-1.1.0.aar (androidx.vectordrawable:vectordrawable-animated:1.1.0) with ExtractAarTransform
+Transforming vectordrawable-animated-1.1.0.aar (androidx.vectordrawable:vectordrawable-animated:1.1.0) with AarResourcesCompilerTransform
+Transforming vectordrawable-1.1.0.aar (androidx.vectordrawable:vectordrawable:1.1.0) with ExtractAarTransform
+Transforming vectordrawable-1.1.0.aar (androidx.vectordrawable:vectordrawable:1.1.0) with AarResourcesCompilerTransform
+Transforming vectordrawable-1.1.0.aar (androidx.vectordrawable:vectordrawable:1.1.0) with ExtractAarTransform
+Transforming vectordrawable-1.1.0.aar (androidx.vectordrawable:vectordrawable:1.1.0) with AarResourcesCompilerTransform
+Transforming viewpager-1.0.0.aar (androidx.viewpager:viewpager:1.0.0) with ExtractAarTransform
+Transforming viewpager-1.0.0.aar (androidx.viewpager:viewpager:1.0.0) with AarResourcesCompilerTransform
+Transforming recyclerview-1.1.0.aar (androidx.recyclerview:recyclerview:1.1.0) with ExtractAarTransform
+Transforming recyclerview-1.1.0.aar (androidx.recyclerview:recyclerview:1.1.0) with AarResourcesCompilerTransform
+Transforming recyclerview-1.1.0.aar (androidx.recyclerview:recyclerview:1.1.0) with ExtractAarTransform
+Transforming recyclerview-1.1.0.aar (androidx.recyclerview:recyclerview:1.1.0) with AarResourcesCompilerTransform
+Transforming customview-1.1.0.aar (androidx.customview:customview:1.1.0) with ExtractAarTransform
+Transforming customview-1.1.0.aar (androidx.customview:customview:1.1.0) with AarResourcesCompilerTransform
+Transforming core-1.13.0.aar (androidx.core:core:1.13.0) with ExtractAarTransform
+Transforming core-1.13.0.aar (androidx.core:core:1.13.0) with AarResourcesCompilerTransform
+Transforming core-1.13.0.aar (androidx.core:core:1.13.0) with ExtractAarTransform
+Transforming core-1.13.0.aar (androidx.core:core:1.13.0) with AarResourcesCompilerTransform
+Transforming room-ktx-2.5.0.aar (androidx.room:room-ktx:2.5.0) with ExtractAarTransform
+Transforming room-ktx-2.5.0.aar (androidx.room:room-ktx:2.5.0) with AarResourcesCompilerTransform
+Transforming room-runtime-2.5.0.aar (androidx.room:room-runtime:2.5.0) with ExtractAarTransform
+Transforming room-runtime-2.5.0.aar (androidx.room:room-runtime:2.5.0) with AarResourcesCompilerTransform
+Transforming annotation-experimental-1.4.0.aar (androidx.annotation:annotation-experimental:1.4.0) with ExtractAarTransform
+Transforming annotation-experimental-1.4.0.aar (androidx.annotation:annotation-experimental:1.4.0) with AarResourcesCompilerTransform
+Transforming sqlite-framework-2.3.0.aar (androidx.sqlite:sqlite-framework:2.3.0) with ExtractAarTransform
+Transforming sqlite-framework-2.3.0.aar (androidx.sqlite:sqlite-framework:2.3.0) with AarResourcesCompilerTransform
+Transforming exifinterface-1.3.7.aar (androidx.exifinterface:exifinterface:1.3.7) with ExtractAarTransform
+Transforming exifinterface-1.3.7.aar (androidx.exifinterface:exifinterface:1.3.7) with AarResourcesCompilerTransform
+Transforming exifinterface-1.3.7.aar (androidx.exifinterface:exifinterface:1.3.7) with ExtractAarTransform
+Transforming exifinterface-1.3.7.aar (androidx.exifinterface:exifinterface:1.3.7) with AarResourcesCompilerTransform
+Transforming cursoradapter-1.0.0.aar (androidx.cursoradapter:cursoradapter:1.0.0) with ExtractAarTransform
+Transforming cursoradapter-1.0.0.aar (androidx.cursoradapter:cursoradapter:1.0.0) with AarResourcesCompilerTransform
+Transforming profileinstaller-1.3.1.aar (androidx.profileinstaller:profileinstaller:1.3.1) with ExtractAarTransform
+Transforming profileinstaller-1.3.1.aar (androidx.profileinstaller:profileinstaller:1.3.1) with AarResourcesCompilerTransform
+Transforming cardview-1.0.0.aar (androidx.cardview:cardview:1.0.0) with ExtractAarTransform
+Transforming cardview-1.0.0.aar (androidx.cardview:cardview:1.0.0) with AarResourcesCompilerTransform
+Transforming interpolator-1.0.0.aar (androidx.interpolator:interpolator:1.0.0) with ExtractAarTransform
+Transforming interpolator-1.0.0.aar (androidx.interpolator:interpolator:1.0.0) with AarResourcesCompilerTransform
+Transforming interpolator-1.0.0.aar (androidx.interpolator:interpolator:1.0.0) with ExtractAarTransform
+Transforming interpolator-1.0.0.aar (androidx.interpolator:interpolator:1.0.0) with AarResourcesCompilerTransform
+Transforming versionedparcelable-1.1.1.aar (androidx.versionedparcelable:versionedparcelable:1.1.1) with ExtractAarTransform
+Transforming versionedparcelable-1.1.1.aar (androidx.versionedparcelable:versionedparcelable:1.1.1) with AarResourcesCompilerTransform
+Transforming startup-runtime-1.1.1.aar (androidx.startup:startup-runtime:1.1.1) with ExtractAarTransform
+Transforming startup-runtime-1.1.1.aar (androidx.startup:startup-runtime:1.1.1) with AarResourcesCompilerTransform
+Transforming tracing-1.0.0.aar (androidx.tracing:tracing:1.0.0) with ExtractAarTransform
+Transforming tracing-1.0.0.aar (androidx.tracing:tracing:1.0.0) with AarResourcesCompilerTransform
+Transforming transport-backend-cct-2.3.3.aar (com.google.android.datatransport:transport-backend-cct:2.3.3) with ExtractAarTransform
+Transforming transport-backend-cct-2.3.3.aar (com.google.android.datatransport:transport-backend-cct:2.3.3) with AarResourcesCompilerTransform
+Transforming transport-runtime-2.2.6.aar (com.google.android.datatransport:transport-runtime:2.2.6) with ExtractAarTransform
+Transforming transport-runtime-2.2.6.aar (com.google.android.datatransport:transport-runtime:2.2.6) with AarResourcesCompilerTransform
+Transforming transport-api-2.2.1.aar (com.google.android.datatransport:transport-api:2.2.1) with ExtractAarTransform
+Transforming transport-api-2.2.1.aar (com.google.android.datatransport:transport-api:2.2.1) with AarResourcesCompilerTransform
+Transforming firebase-components-16.1.0.aar (com.google.firebase:firebase-components:16.1.0) with ExtractAarTransform
+Transforming firebase-components-16.1.0.aar (com.google.firebase:firebase-components:16.1.0) with AarResourcesCompilerTransform
+Transforming firebase-encoders-json-17.1.0.aar (com.google.firebase:firebase-encoders-json:17.1.0) with ExtractAarTransform
+Transforming firebase-encoders-json-17.1.0.aar (com.google.firebase:firebase-encoders-json:17.1.0) with AarResourcesCompilerTransform
+Transforming core-runtime-2.2.0.aar (androidx.arch.core:core-runtime:2.2.0) with ExtractAarTransform
+Transforming core-runtime-2.2.0.aar (androidx.arch.core:core-runtime:2.2.0) with AarResourcesCompilerTransform
+Transforming documentfile-1.0.0.aar (androidx.documentfile:documentfile:1.0.0) with ExtractAarTransform
+Transforming documentfile-1.0.0.aar (androidx.documentfile:documentfile:1.0.0) with AarResourcesCompilerTransform
+Transforming localbroadcastmanager-1.0.0.aar (androidx.localbroadcastmanager:localbroadcastmanager:1.0.0) with ExtractAarTransform
+Transforming localbroadcastmanager-1.0.0.aar (androidx.localbroadcastmanager:localbroadcastmanager:1.0.0) with AarResourcesCompilerTransform
+Transforming print-1.0.0.aar (androidx.print:print:1.0.0) with ExtractAarTransform
+Transforming print-1.0.0.aar (androidx.print:print:1.0.0) with AarResourcesCompilerTransform
+Transforming sqlite-2.3.0.aar (androidx.sqlite:sqlite:2.3.0) with ExtractAarTransform
+Transforming sqlite-2.3.0.aar (androidx.sqlite:sqlite:2.3.0) with AarResourcesCompilerTransform
+Transforming image-1.0.0-beta1.aar (com.google.android.odml:image:1.0.0-beta1) with ExtractAarTransform
+Transforming image-1.0.0-beta1.aar (com.google.android.odml:image:1.0.0-beta1) with AarResourcesCompilerTransform
+Transforming material-1.12.0.aar (com.google.android.material:material:1.12.0) with ExtractAarTransform
+Transforming material-1.12.0.aar (com.google.android.material:material:1.12.0) with LibrarySymbolTableTransform
+Transforming constraintlayout-2.1.4.aar (androidx.constraintlayout:constraintlayout:2.1.4) with ExtractAarTransform
+Transforming constraintlayout-2.1.4.aar (androidx.constraintlayout:constraintlayout:2.1.4) with LibrarySymbolTableTransform
+Transforming camera-video-1.3.4.aar (androidx.camera:camera-video:1.3.4) with ExtractAarTransform
+Transforming camera-video-1.3.4.aar (androidx.camera:camera-video:1.3.4) with LibrarySymbolTableTransform
+Transforming camera-lifecycle-1.3.4.aar (androidx.camera:camera-lifecycle:1.3.4) with ExtractAarTransform
+Transforming camera-lifecycle-1.3.4.aar (androidx.camera:camera-lifecycle:1.3.4) with LibrarySymbolTableTransform
+Transforming camera-camera2-1.3.4.aar (androidx.camera:camera-camera2:1.3.4) with ExtractAarTransform
+Transforming camera-camera2-1.3.4.aar (androidx.camera:camera-camera2:1.3.4) with LibrarySymbolTableTransform
+Transforming camera-core-1.3.4.aar (androidx.camera:camera-core:1.3.4) with ExtractAarTransform
+Transforming camera-core-1.3.4.aar (androidx.camera:camera-core:1.3.4) with LibrarySymbolTableTransform
+Transforming camera-view-1.3.4.aar (androidx.camera:camera-view:1.3.4) with ExtractAarTransform
+Transforming camera-view-1.3.4.aar (androidx.camera:camera-view:1.3.4) with LibrarySymbolTableTransform
+Transforming appcompat-resources-1.7.0.aar (androidx.appcompat:appcompat-resources:1.7.0) with ExtractAarTransform
+Transforming appcompat-resources-1.7.0.aar (androidx.appcompat:appcompat-resources:1.7.0) with LibrarySymbolTableTransform
+Transforming appcompat-1.7.0.aar (androidx.appcompat:appcompat:1.7.0) with ExtractAarTransform
+Transforming appcompat-1.7.0.aar (androidx.appcompat:appcompat:1.7.0) with LibrarySymbolTableTransform
+Transforming viewpager2-1.0.0.aar (androidx.viewpager2:viewpager2:1.0.0) with ExtractAarTransform
+Transforming viewpager2-1.0.0.aar (androidx.viewpager2:viewpager2:1.0.0) with LibrarySymbolTableTransform
+Transforming barcode-scanning-17.2.0.aar (com.google.mlkit:barcode-scanning:17.2.0) with ExtractAarTransform
+Transforming barcode-scanning-17.2.0.aar (com.google.mlkit:barcode-scanning:17.2.0) with LibrarySymbolTableTransform
+Transforming text-recognition-16.0.0.aar (com.google.mlkit:text-recognition:16.0.0) with ExtractAarTransform
+Transforming text-recognition-16.0.0.aar (com.google.mlkit:text-recognition:16.0.0) with LibrarySymbolTableTransform
+Transforming play-services-mlkit-barcode-scanning-18.3.0.aar (com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.0) with ExtractAarTransform
+Transforming play-services-mlkit-barcode-scanning-18.3.0.aar (com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.0) with LibrarySymbolTableTransform
+Transforming barcode-scanning-common-17.0.0.aar (com.google.mlkit:barcode-scanning-common:17.0.0) with ExtractAarTransform
+Transforming barcode-scanning-common-17.0.0.aar (com.google.mlkit:barcode-scanning-common:17.0.0) with LibrarySymbolTableTransform
+Transforming text-recognition-bundled-common-16.0.0.aar (com.google.mlkit:text-recognition-bundled-common:16.0.0) with ExtractAarTransform
+Transforming text-recognition-bundled-common-16.0.0.aar (com.google.mlkit:text-recognition-bundled-common:16.0.0) with LibrarySymbolTableTransform
+Transforming play-services-mlkit-text-recognition-19.0.0.aar (com.google.android.gms:play-services-mlkit-text-recognition:19.0.0) with ExtractAarTransform
+Transforming play-services-mlkit-text-recognition-19.0.0.aar (com.google.android.gms:play-services-mlkit-text-recognition:19.0.0) with LibrarySymbolTableTransform
+Transforming play-services-mlkit-text-recognition-common-19.0.0.aar (com.google.android.gms:play-services-mlkit-text-recognition-common:19.0.0) with ExtractAarTransform
+Transforming play-services-mlkit-text-recognition-common-19.0.0.aar (com.google.android.gms:play-services-mlkit-text-recognition-common:19.0.0) with LibrarySymbolTableTransform
+Transforming vision-common-17.3.0.aar (com.google.mlkit:vision-common:17.3.0) with ExtractAarTransform
+Transforming vision-common-17.3.0.aar (com.google.mlkit:vision-common:17.3.0) with LibrarySymbolTableTransform
+Transforming common-18.9.0.aar (com.google.mlkit:common:18.9.0) with ExtractAarTransform
+Transforming common-18.9.0.aar (com.google.mlkit:common:18.9.0) with LibrarySymbolTableTransform
+Transforming play-services-base-18.1.0.aar (com.google.android.gms:play-services-base:18.1.0) with ExtractAarTransform
+Transforming play-services-base-18.1.0.aar (com.google.android.gms:play-services-base:18.1.0) with LibrarySymbolTableTransform
+Transforming vision-interfaces-16.2.0.aar (com.google.mlkit:vision-interfaces:16.2.0) with ExtractAarTransform
+Transforming vision-interfaces-16.2.0.aar (com.google.mlkit:vision-interfaces:16.2.0) with LibrarySymbolTableTransform
+Transforming play-services-tasks-18.0.2.aar (com.google.android.gms:play-services-tasks:18.0.2) with ExtractAarTransform
+Transforming play-services-tasks-18.0.2.aar (com.google.android.gms:play-services-tasks:18.0.2) with LibrarySymbolTableTransform
+Transforming play-services-basement-18.1.0.aar (com.google.android.gms:play-services-basement:18.1.0) with ExtractAarTransform
+Transforming play-services-basement-18.1.0.aar (com.google.android.gms:play-services-basement:18.1.0) with LibrarySymbolTableTransform
+Transforming fragment-1.5.4.aar (androidx.fragment:fragment:1.5.4) with ExtractAarTransform
+Transforming fragment-1.5.4.aar (androidx.fragment:fragment:1.5.4) with LibrarySymbolTableTransform
+Transforming fragment-1.5.4.aar (androidx.fragment:fragment:1.5.4) with ExtractAarTransform
+Transforming fragment-1.5.4.aar (androidx.fragment:fragment:1.5.4) with LibrarySymbolTableTransform
+Transforming activity-1.8.0.aar (androidx.activity:activity:1.8.0) with ExtractAarTransform
+Transforming activity-1.8.0.aar (androidx.activity:activity:1.8.0) with LibrarySymbolTableTransform
+Transforming savedstate-1.2.1.aar (androidx.savedstate:savedstate:1.2.1) with ExtractAarTransform
+Transforming savedstate-1.2.1.aar (androidx.savedstate:savedstate:1.2.1) with LibrarySymbolTableTransform
+Transforming work-runtime-ktx-2.9.0.aar (androidx.work:work-runtime-ktx:2.9.0) with ExtractAarTransform
+Transforming work-runtime-ktx-2.9.0.aar (androidx.work:work-runtime-ktx:2.9.0) with LibrarySymbolTableTransform
+Transforming work-runtime-2.9.0.aar (androidx.work:work-runtime:2.9.0) with ExtractAarTransform
+Transforming work-runtime-2.9.0.aar (androidx.work:work-runtime:2.9.0) with LibrarySymbolTableTransform
+Transforming transition-1.5.0.aar (androidx.transition:transition:1.5.0) with ExtractAarTransform
+Transforming transition-1.5.0.aar (androidx.transition:transition:1.5.0) with LibrarySymbolTableTransform
+Transforming dynamicanimation-1.0.0.aar (androidx.dynamicanimation:dynamicanimation:1.0.0) with ExtractAarTransform
+Transforming dynamicanimation-1.0.0.aar (androidx.dynamicanimation:dynamicanimation:1.0.0) with LibrarySymbolTableTransform
+Transforming legacy-support-core-utils-1.0.0.aar (androidx.legacy:legacy-support-core-utils:1.0.0) with ExtractAarTransform
+Transforming legacy-support-core-utils-1.0.0.aar (androidx.legacy:legacy-support-core-utils:1.0.0) with LibrarySymbolTableTransform
+Transforming loader-1.0.0.aar (androidx.loader:loader:1.0.0) with ExtractAarTransform
+Transforming loader-1.0.0.aar (androidx.loader:loader:1.0.0) with LibrarySymbolTableTransform
+Transforming loader-1.0.0.aar (androidx.loader:loader:1.0.0) with ExtractAarTransform
+Transforming loader-1.0.0.aar (androidx.loader:loader:1.0.0) with LibrarySymbolTableTransform
+Transforming emoji2-views-helper-1.3.0.aar (androidx.emoji2:emoji2-views-helper:1.3.0) with ExtractAarTransform
+Transforming emoji2-views-helper-1.3.0.aar (androidx.emoji2:emoji2-views-helper:1.3.0) with LibrarySymbolTableTransform
+Transforming emoji2-1.3.0.aar (androidx.emoji2:emoji2:1.3.0) with ExtractAarTransform
+Transforming emoji2-1.3.0.aar (androidx.emoji2:emoji2:1.3.0) with LibrarySymbolTableTransform
+Transforming lifecycle-service-2.6.2.aar (androidx.lifecycle:lifecycle-service:2.6.2) with ExtractAarTransform
+Transforming lifecycle-service-2.6.2.aar (androidx.lifecycle:lifecycle-service:2.6.2) with LibrarySymbolTableTransform
+Transforming lifecycle-viewmodel-2.6.2.aar (androidx.lifecycle:lifecycle-viewmodel:2.6.2) with ExtractAarTransform
+Transforming lifecycle-viewmodel-2.6.2.aar (androidx.lifecycle:lifecycle-viewmodel:2.6.2) with LibrarySymbolTableTransform
+Transforming lifecycle-viewmodel-2.6.2.aar (androidx.lifecycle:lifecycle-viewmodel:2.6.2) with ExtractAarTransform
+Transforming lifecycle-viewmodel-2.6.2.aar (androidx.lifecycle:lifecycle-viewmodel:2.6.2) with LibrarySymbolTableTransform
+Transforming lifecycle-process-2.6.2.aar (androidx.lifecycle:lifecycle-process:2.6.2) with ExtractAarTransform
+Transforming lifecycle-process-2.6.2.aar (androidx.lifecycle:lifecycle-process:2.6.2) with LibrarySymbolTableTransform
+Transforming lifecycle-livedata-core-2.6.2.aar (androidx.lifecycle:lifecycle-livedata-core:2.6.2) with ExtractAarTransform
+Transforming lifecycle-livedata-core-2.6.2.aar (androidx.lifecycle:lifecycle-livedata-core:2.6.2) with LibrarySymbolTableTransform
+Transforming lifecycle-livedata-2.6.2.aar (androidx.lifecycle:lifecycle-livedata:2.6.2) with ExtractAarTransform
+Transforming lifecycle-livedata-2.6.2.aar (androidx.lifecycle:lifecycle-livedata:2.6.2) with LibrarySymbolTableTransform
+Transforming lifecycle-livedata-2.6.2.aar (androidx.lifecycle:lifecycle-livedata:2.6.2) with ExtractAarTransform
+Transforming lifecycle-livedata-2.6.2.aar (androidx.lifecycle:lifecycle-livedata:2.6.2) with LibrarySymbolTableTransform
+Transforming lifecycle-runtime-2.6.2.aar (androidx.lifecycle:lifecycle-runtime:2.6.2) with ExtractAarTransform
+Transforming lifecycle-runtime-2.6.2.aar (androidx.lifecycle:lifecycle-runtime:2.6.2) with LibrarySymbolTableTransform
+Transforming lifecycle-viewmodel-savedstate-2.6.2.aar (androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2) with ExtractAarTransform
+Transforming lifecycle-viewmodel-savedstate-2.6.2.aar (androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2) with LibrarySymbolTableTransform
+Transforming core-ktx-1.13.0.aar (androidx.core:core-ktx:1.13.0) with ExtractAarTransform
+Transforming core-ktx-1.13.0.aar (androidx.core:core-ktx:1.13.0) with LibrarySymbolTableTransform
+Transforming drawerlayout-1.1.1.aar (androidx.drawerlayout:drawerlayout:1.1.1) with ExtractAarTransform
+Transforming drawerlayout-1.1.1.aar (androidx.drawerlayout:drawerlayout:1.1.1) with LibrarySymbolTableTransform
+Transforming coordinatorlayout-1.1.0.aar (androidx.coordinatorlayout:coordinatorlayout:1.1.0) with ExtractAarTransform
+Transforming coordinatorlayout-1.1.0.aar (androidx.coordinatorlayout:coordinatorlayout:1.1.0) with LibrarySymbolTableTransform
+Transforming vectordrawable-animated-1.1.0.aar (androidx.vectordrawable:vectordrawable-animated:1.1.0) with ExtractAarTransform
+Transforming vectordrawable-animated-1.1.0.aar (androidx.vectordrawable:vectordrawable-animated:1.1.0) with LibrarySymbolTableTransform
+Transforming vectordrawable-1.1.0.aar (androidx.vectordrawable:vectordrawable:1.1.0) with ExtractAarTransform
+Transforming vectordrawable-1.1.0.aar (androidx.vectordrawable:vectordrawable:1.1.0) with LibrarySymbolTableTransform
+Transforming vectordrawable-1.1.0.aar (androidx.vectordrawable:vectordrawable:1.1.0) with ExtractAarTransform
+Transforming vectordrawable-1.1.0.aar (androidx.vectordrawable:vectordrawable:1.1.0) with LibrarySymbolTableTransform
+Transforming viewpager-1.0.0.aar (androidx.viewpager:viewpager:1.0.0) with ExtractAarTransform
+Transforming viewpager-1.0.0.aar (androidx.viewpager:viewpager:1.0.0) with LibrarySymbolTableTransform
+Transforming recyclerview-1.1.0.aar (androidx.recyclerview:recyclerview:1.1.0) with ExtractAarTransform
+Transforming recyclerview-1.1.0.aar (androidx.recyclerview:recyclerview:1.1.0) with LibrarySymbolTableTransform
+Transforming recyclerview-1.1.0.aar (androidx.recyclerview:recyclerview:1.1.0) with ExtractAarTransform
+Transforming recyclerview-1.1.0.aar (androidx.recyclerview:recyclerview:1.1.0) with LibrarySymbolTableTransform
+Transforming customview-1.1.0.aar (androidx.customview:customview:1.1.0) with ExtractAarTransform
+Transforming customview-1.1.0.aar (androidx.customview:customview:1.1.0) with LibrarySymbolTableTransform
+Transforming core-1.13.0.aar (androidx.core:core:1.13.0) with ExtractAarTransform
+Transforming core-1.13.0.aar (androidx.core:core:1.13.0) with LibrarySymbolTableTransform
+Transforming core-1.13.0.aar (androidx.core:core:1.13.0) with ExtractAarTransform
+Transforming core-1.13.0.aar (androidx.core:core:1.13.0) with LibrarySymbolTableTransform
+Transforming room-ktx-2.5.0.aar (androidx.room:room-ktx:2.5.0) with ExtractAarTransform
+Transforming room-ktx-2.5.0.aar (androidx.room:room-ktx:2.5.0) with LibrarySymbolTableTransform
+Transforming room-runtime-2.5.0.aar (androidx.room:room-runtime:2.5.0) with ExtractAarTransform
+Transforming room-runtime-2.5.0.aar (androidx.room:room-runtime:2.5.0) with LibrarySymbolTableTransform
+Transforming annotation-experimental-1.4.0.aar (androidx.annotation:annotation-experimental:1.4.0) with ExtractAarTransform
+Transforming annotation-experimental-1.4.0.aar (androidx.annotation:annotation-experimental:1.4.0) with LibrarySymbolTableTransform
+Transforming sqlite-framework-2.3.0.aar (androidx.sqlite:sqlite-framework:2.3.0) with ExtractAarTransform
+Transforming sqlite-framework-2.3.0.aar (androidx.sqlite:sqlite-framework:2.3.0) with LibrarySymbolTableTransform
+Transforming exifinterface-1.3.7.aar (androidx.exifinterface:exifinterface:1.3.7) with ExtractAarTransform
+Transforming exifinterface-1.3.7.aar (androidx.exifinterface:exifinterface:1.3.7) with LibrarySymbolTableTransform
+Transforming exifinterface-1.3.7.aar (androidx.exifinterface:exifinterface:1.3.7) with ExtractAarTransform
+Transforming exifinterface-1.3.7.aar (androidx.exifinterface:exifinterface:1.3.7) with LibrarySymbolTableTransform
+Transforming cursoradapter-1.0.0.aar (androidx.cursoradapter:cursoradapter:1.0.0) with ExtractAarTransform
+Transforming cursoradapter-1.0.0.aar (androidx.cursoradapter:cursoradapter:1.0.0) with LibrarySymbolTableTransform
+Transforming profileinstaller-1.3.1.aar (androidx.profileinstaller:profileinstaller:1.3.1) with ExtractAarTransform
+Transforming profileinstaller-1.3.1.aar (androidx.profileinstaller:profileinstaller:1.3.1) with LibrarySymbolTableTransform
+Transforming cardview-1.0.0.aar (androidx.cardview:cardview:1.0.0) with ExtractAarTransform
+Transforming cardview-1.0.0.aar (androidx.cardview:cardview:1.0.0) with LibrarySymbolTableTransform
+Transforming interpolator-1.0.0.aar (androidx.interpolator:interpolator:1.0.0) with ExtractAarTransform
+Transforming interpolator-1.0.0.aar (androidx.interpolator:interpolator:1.0.0) with LibrarySymbolTableTransform
+Transforming interpolator-1.0.0.aar (androidx.interpolator:interpolator:1.0.0) with ExtractAarTransform
+Transforming interpolator-1.0.0.aar (androidx.interpolator:interpolator:1.0.0) with LibrarySymbolTableTransform
+Transforming versionedparcelable-1.1.1.aar (androidx.versionedparcelable:versionedparcelable:1.1.1) with ExtractAarTransform
+Transforming versionedparcelable-1.1.1.aar (androidx.versionedparcelable:versionedparcelable:1.1.1) with LibrarySymbolTableTransform
+Transforming startup-runtime-1.1.1.aar (androidx.startup:startup-runtime:1.1.1) with ExtractAarTransform
+Transforming startup-runtime-1.1.1.aar (androidx.startup:startup-runtime:1.1.1) with LibrarySymbolTableTransform
+Transforming tracing-1.0.0.aar (androidx.tracing:tracing:1.0.0) with ExtractAarTransform
+Transforming tracing-1.0.0.aar (androidx.tracing:tracing:1.0.0) with LibrarySymbolTableTransform
+Transforming transport-backend-cct-2.3.3.aar (com.google.android.datatransport:transport-backend-cct:2.3.3) with ExtractAarTransform
+Transforming transport-backend-cct-2.3.3.aar (com.google.android.datatransport:transport-backend-cct:2.3.3) with LibrarySymbolTableTransform
+Transforming transport-runtime-2.2.6.aar (com.google.android.datatransport:transport-runtime:2.2.6) with ExtractAarTransform
+Transforming transport-runtime-2.2.6.aar (com.google.android.datatransport:transport-runtime:2.2.6) with LibrarySymbolTableTransform
+Transforming transport-api-2.2.1.aar (com.google.android.datatransport:transport-api:2.2.1) with ExtractAarTransform
+Transforming transport-api-2.2.1.aar (com.google.android.datatransport:transport-api:2.2.1) with LibrarySymbolTableTransform
+Transforming firebase-components-16.1.0.aar (com.google.firebase:firebase-components:16.1.0) with ExtractAarTransform
+Transforming firebase-components-16.1.0.aar (com.google.firebase:firebase-components:16.1.0) with LibrarySymbolTableTransform
+Transforming firebase-encoders-json-17.1.0.aar (com.google.firebase:firebase-encoders-json:17.1.0) with ExtractAarTransform
+Transforming firebase-encoders-json-17.1.0.aar (com.google.firebase:firebase-encoders-json:17.1.0) with LibrarySymbolTableTransform
+Transforming core-runtime-2.2.0.aar (androidx.arch.core:core-runtime:2.2.0) with ExtractAarTransform
+Transforming core-runtime-2.2.0.aar (androidx.arch.core:core-runtime:2.2.0) with LibrarySymbolTableTransform
+Transforming documentfile-1.0.0.aar (androidx.documentfile:documentfile:1.0.0) with ExtractAarTransform
+Transforming documentfile-1.0.0.aar (androidx.documentfile:documentfile:1.0.0) with LibrarySymbolTableTransform
+Transforming localbroadcastmanager-1.0.0.aar (androidx.localbroadcastmanager:localbroadcastmanager:1.0.0) with ExtractAarTransform
+Transforming localbroadcastmanager-1.0.0.aar (androidx.localbroadcastmanager:localbroadcastmanager:1.0.0) with LibrarySymbolTableTransform
+Transforming print-1.0.0.aar (androidx.print:print:1.0.0) with ExtractAarTransform
+Transforming print-1.0.0.aar (androidx.print:print:1.0.0) with LibrarySymbolTableTransform
+Transforming sqlite-2.3.0.aar (androidx.sqlite:sqlite:2.3.0) with ExtractAarTransform
+Transforming sqlite-2.3.0.aar (androidx.sqlite:sqlite:2.3.0) with LibrarySymbolTableTransform
+Transforming image-1.0.0-beta1.aar (com.google.android.odml:image:1.0.0-beta1) with ExtractAarTransform
+Transforming image-1.0.0-beta1.aar (com.google.android.odml:image:1.0.0-beta1) with LibrarySymbolTableTransform
+Caching disabled for task ':app:processDebugResources' because:
+  Build cache is disabled
+Task ':app:processDebugResources' is not up-to-date because:
+  Task has failed previously.
+The input changes require a full rebuild for incremental task ':app:processDebugResources'.
+AAPT2 aapt2-8.2.1-10154469-osx Daemon #0: starting
+Android resource linking failed:
+process = AAPT2 aapt2-8.2.1-10154469-osx Daemon #0:
+command = /Users/nicholasjohnstone/.gradle/caches/transforms-3/260ee9e99f0cde0e7aff13440b3c3691/transformed/aapt2-8.2.1-10154469-osx/aapt2 link -I\
+        /Users/nicholasjohnstone/Library/Android/sdk/platforms/android-34/android.jar\
+        --manifest\
+        /Users/nicholasjohnstone/Desktop/quincyedgepaced copy/app/build/intermediates/packaged_manifests/debug/AndroidManifest.xml\
+        -o\
+        /Users/nicholasjohnstone/Desktop/quincyedgepaced copy/app/build/intermediates/processed_res/debug/out/resources-debug.ap_\
+        -R\
+        @/Users/nicholasjohnstone/Desktop/quincyedgepaced copy/app/build/intermediates/incremental/processDebugResources/resources-list-for-resources-debug.ap_.txt\
+        --auto-add-overlay\
+        --custom-package\
+        com.example.quincyedgepaced\
+        -0\
+        apk\
+        --output-text-symbols\
+        /Users/nicholasjohnstone/Desktop/quincyedgepaced copy/app/build/intermediates/runtime_symbol_list/debug/R.txt\
+        --no-version-vectors\
+        --proguard-minimal-keep-rules\
+        --no-proguard-location-reference\
+        --emit-ids\
+        /Users/nicholasjohnstone/Desktop/quincyedgepaced copy/app/build/intermediates/stable_resource_ids_file/debug/stableIds.txt
+AAPT2 aapt2-8.2.1-10154469-osx Daemon #0: shutdown
+13 actionable tasks: 2 executed, 11 up-to-date
+Watched directory hierarchies: [/Users/nicholasjohnstone/Desktop/quincyedgepaced copy]

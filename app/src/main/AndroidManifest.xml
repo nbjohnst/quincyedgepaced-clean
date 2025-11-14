@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.example.quincyedgepaced">
+
+    <!-- Permissions -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <!-- <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" /> -->
+
+    <!-- Hardware hints (non-blocking) -->
+    <uses-feature android:name="android.hardware.camera.any" android:required="false" />
+    <uses-feature android:name="android.hardware.camera.autofocus" android:required="false" />
+    <uses-feature android:name="android.hardware.camera.flash" android:required="false" />
+
+    <application
+        android:name=".App"
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.QuincyEdge"
+        tools:targetApi="31">
+
+        <!-- Launcher -->
+        <activity
+            android:name="com.example.quincyedgepaced.MainActivity"
+            android:exported="true"
+            android:resizeableActivity="true"
+            android:screenOrientation="sensor">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Still image review (adb-startable) -->
+        <activity
+            android:name="com.example.quincyedgepaced.review.ImageReviewActivity"
+            android:exported="true"
+            android:label="Image Review"
+            android:resizeableActivity="true"
+            android:screenOrientation="sensor" />
+
+        <!-- Video review (adb-startable) -->
+        <activity
+            android:name="com.example.quincyedgepaced.review.VideoReviewActivity"
+            android:exported="true"
+            android:label="Video Review"
+            android:resizeableActivity="true"
+            android:screenOrientation="sensor" />
+
+    </application>
+</manifest>

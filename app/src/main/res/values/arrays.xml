@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Setup: line choices -->
+    <string-array name="setup_lines">
+        <item>Primary</item>
+        <item>Secondary</item>
+        <item>Aux</item>
+    </string-array>
+
+    <!-- Setup: facade choices -->
+    <string-array name="setup_facades">
+        <item>North</item>
+        <item>East</item>
+        <item>South</item>
+        <item>West</item>
+    </string-array>
+
+    <!-- Back-compat aliases (so existing layouts/code keep compiling) -->
+    <string-array name="line_entries">
+        <item>Primary</item>
+        <item>Secondary</item>
+        <item>Aux</item>
+    </string-array>
+
+    <string-array name="facade_entries">
+        <item>North</item>
+        <item>East</item>
+        <item>South</item>
+        <item>West</item>
+    </string-array>
+
+</resources>
