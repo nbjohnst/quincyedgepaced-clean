@@ -41,3 +41,7 @@ app/release/
 app/build/
 app/release/
 *.apk
+
+# Logs
+logs/
+*.log
